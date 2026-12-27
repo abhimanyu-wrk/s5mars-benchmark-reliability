@@ -1,0 +1,31 @@
+{
+ "run_id": "s5_YOLO11m-seg-576_s42",
+ "configuration": "YOLO11m-seg",
+ "cell": "YOLO",
+ "reported_in": "main; per-class",
+ "dataset": "s5mars",
+ "architecture": "yolo11m-seg",
+ "seed": 42,
+ "init_weights": "yolo11m-seg.pt (Ultralytics, COCO)",
+ "input": {
+  "imgsz": 576
+ },
+ "num_detections": 100,
+ "schedule": {
+  "epochs": 32,
+  "batch": 16,
+  "note": "160k image presentations, as for Mask DINO; other settings are Ultralytics defaults"
+ },
+ "selection": {
+  "metric": "Ultralytics fitness",
+  "split": "val"
+ },
+ "run_config": {
+  "run_id": "s5_YOLO11m-seg-576_s42",
+  "seed": 42,
+  "model": "yolo11m-seg.pt",
+  "imgsz": 576,
+  "batch": 16,
+  "epochs": null
+ }
+}

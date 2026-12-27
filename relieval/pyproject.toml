@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "relieval"
+version = "1.0.0"
+description = "Reliability checks for COCO-format instance-segmentation comparisons"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "scipy>=1.8", "pycocotools>=2.0.6"]
+
+[project.optional-dependencies]
+labels = ["opencv-python-headless"]
+test = ["pytest>=7"]
+
+[project.scripts]
+relieval = "relieval.cli:main"
+
+[tool.setuptools]
+packages = ["relieval"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

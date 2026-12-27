@@ -1,0 +1,10 @@
+class,type,n_gt_instances,n_images
+sky,stuff,153,147
+ridge,stuff,224,218
+soil,stuff,811,510
+sand,stuff,188,133
+bedrock,stuff,9903,777
+rock,thing,2485,544
+rover,thing,30,25
+trace,thing,30,15
+hole,thing,12,8

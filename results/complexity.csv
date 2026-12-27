@@ -1,0 +1,9 @@
+model,num_queries,params_M,GFLOPs,FPS_FP32,FPS_FP16,peak_memory_FP32_MB,reported_in
+"Base, Base+W, Base-full",100,43.78,129.566,9.835,10.283,816.34,model size and speed
+Base + texture module,100,44.4361,151.058,9.38,9.936,818.85,text (cost per module)
+Base + texture + context modules,100,45.4233,179.193,8.644,9.143,822.61,text (cost per module)
+"Base+M, Base+MW",100,45.5567,179.436,8.429,8.771,823.12,model size and speed
+"Base, Base+W, Base-full",300,43.78,141.557,6.613,6.943,1216.40,not reported (query number of the AI4MARS runs)
+"Base+M, Base+MW",300,45.5567,191.914,5.818,6.1,1223.18,not reported (query number of the AI4MARS runs)
+Mask2Former,100,43.952,133.728,15.164,16.632,817.47,model size and speed
+YOLO11m-seg (incl. NMS and mask assembly),,22.3423,72.325,45.477,51.432,226.53,model size and speed

@@ -1,0 +1,62 @@
+key,value,ci95_low,ci95_high,unit,place_in_paper,method
+ap6_overlap_third3_minus_third1_balanced,5.8,2.6,9.5,pp,effect of shared ground,"Six-class mask AP, mean of the five Mask DINO configurations of the first series, published lists; image weights balance content; 500 resamples of sols"
+recall_inside_minus_outside_shared_area,-0.3,-1.6,1.0,pp,effect of shared ground,Recall at IoU 0.5 of instances inside and outside the shared area of the same image; linear model; 2000 resamples of sols
+published_val_minus_matched_test_rock,16.40,6.32,24.75,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+clean_val_minus_matched_test_rock,-0.51,-11.88,8.61,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+val_excess_published_minus_clean_rock,16.91,3.70,31.16,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+published_val_minus_matched_test_bedrock,6.55,3.07,10.13,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+clean_val_minus_matched_test_bedrock,-0.93,-5.36,3.92,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+val_excess_published_minus_clean_bedrock,7.48,2.05,12.80,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+published_val_minus_matched_test_instance_weighted,7.73,4.41,10.60,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+clean_val_minus_matched_test_instance_weighted,0.52,-3.36,4.47,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+val_excess_published_minus_clean_instance_weighted,7.22,2.45,11.75,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+published_val_minus_matched_test_class_mean,3.75,-5.23,11.85,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+clean_val_minus_matched_test_class_mean,3.91,-4.20,13.26,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+val_excess_published_minus_clean_class_mean,-0.17,-12.78,11.87,pp,validation as a guide,AP on the validation list minus AP on test images with matching class counts; mean over 22 Mask DINO runs; resampled images
+seed_variance_share_sky_Base-full,-1.3,-17.8,5.5,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_ridge_Base-full,0.4,-19.8,15.7,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_soil_Base-full,3.1,-8.5,25.5,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_sand_Base-full,4.4,-42.6,32.5,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_bedrock_Base-full,2.2,-1.5,10.3,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_rock_Base-full,0.8,-7.3,7.3,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_rover_Base-full,10.0,-27.8,80.5,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_trace_Base-full,53.3,27.0,79.2,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_hole_Base-full,27.0,-18.3,62.9,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_sky_Mask2Former,12.0,4.9,17.7,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_ridge_Mask2Former,11.1,3.6,18.1,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_soil_Mask2Former,1.7,-4.0,7.9,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_sand_Mask2Former,8.4,-1.8,18.6,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_bedrock_Mask2Former,1.0,-2.8,4.9,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_rock_Mask2Former,-0.1,-10.9,6.9,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_rover_Mask2Former,21.2,-27.7,47.4,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_trace_Mask2Former,10.1,-41.8,46.4,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_hole_Mask2Former,34.6,-39.3,142.1,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_sky_YOLO11m-seg,11.3,6.2,19.7,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_ridge_YOLO11m-seg,4.9,-8.1,22.2,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_soil_YOLO11m-seg,2.6,-10.7,24.5,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_sand_YOLO11m-seg,4.7,-2.1,10.2,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_bedrock_YOLO11m-seg,1.8,-2.7,12.7,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_rock_YOLO11m-seg,2.6,-3.1,13.6,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_rover_YOLO11m-seg,3.2,-43.1,20.9,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_trace_YOLO11m-seg,21.9,10.2,35.6,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+seed_variance_share_hole_YOLO11m-seg,47.0,-5.9,82.7,%,one rare class dominates the score,"Share of the class in the seed variance of class-mean test AP, five seeds; resampled seeds"
+image_interval_Base-full-Base,3.54,1.31,5.57,pp,rare classes; incompletely loaded weights,Class-mean test AP; interval from resampling the test images only
+image_interval_Mask2Former-Base+W,1.48,-0.50,3.05,pp,rare classes; incompletely loaded weights,Class-mean test AP; interval from resampling the test images only
+image_interval_Mask2Former-Base-full,-1.06,-2.54,0.70,pp,rare classes; incompletely loaded weights,Class-mean test AP; interval from resampling the test images only
+six_repeated_test_images_removed_max_change_of_a_run,0.13,,,pp,effect of shared ground,"Largest change of class-mean test AP of 25 runs (23 Mask DINO, 2 Mask2Former of the first series) when the 6 test images in the training list are left out"
+six_repeated_test_images_removed_max_change_of_a_primary_contrast,0.02,,,pp,effect of shared ground,The same for the three primary contrasts
+without_four_hole_image_Mask2Former-Base+W,0.6,,,pp,behavior of single instances,Difference of class-mean test AP (five seeds each) after leaving out the test image with four hole instances; with it: +1.48
+without_four_hole_image_Base-full-Base,2.24,,,pp,behavior of single instances,Difference of class-mean test AP (five seeds each) after leaving out the test image with four hole instances; with it: +3.54
+without_four_hole_image_Mask2Former-Base-full,-0.3,,,pp,behavior of single instances,Difference of class-mean test AP (five seeds each) after leaving out the test image with four hole instances; with it: -1.06
+without_four_hole_image_Base+M-Base,0.12,,,pp,behavior of single instances,Difference of class-mean test AP (five seeds each) after leaving out the test image with four hole instances; with it: +0.78
+without_four_hole_image_Base+W-Base,1.34,,,pp,behavior of single instances,Difference of class-mean test AP (five seeds each) after leaving out the test image with four hole instances; with it: +1.00
+learned_weight_w_det_s5mars,,1.2484,1.2501,,appendix on uncertainty weighting,"Range of the learned detection weight over training on S5Mars, from the logs (start value 1.25); the two limits are the smallest and largest value"
+label_agreement_same_class_sky,98.2,95.7,99.5,%,table of label agreement,"20 million pixels, 51 sequences; most frequent other class: ridge (1.7%); 2000 resamples of sequences"
+label_agreement_same_class_ridge,99.1,98.2,99.6,%,table of label agreement,"61 million pixels, 72 sequences; most frequent other class: sky (0.6%); 2000 resamples of sequences"
+label_agreement_same_class_soil,96.9,94.2,97.5,%,table of label agreement,"84 million pixels, 159 sequences; most frequent other class: bedrock (2.2%); 2000 resamples of sequences"
+label_agreement_same_class_sand,94.4,89.6,97.4,%,table of label agreement,"10 million pixels, 51 sequences; most frequent other class: soil (4.8%); 2000 resamples of sequences"
+label_agreement_same_class_bedrock,97.3,96.7,98.1,%,table of label agreement,"343 million pixels, 263 sequences; most frequent other class: rock (2.0%); 2000 resamples of sequences"
+label_agreement_same_class_rock,64.5,53.6,73.6,%,table of label agreement,"20 million pixels, 163 sequences; most frequent other class: bedrock (35.0%); 2000 resamples of sequences"
+label_agreement_same_class_rover,95.1,89.3,99.2,%,table of label agreement,"0.9 million pixels, 8 sequences; most frequent other class: bedrock (4.6%); 2000 resamples of sequences"
+label_agreement_same_class_trace,97.5,93.2,99.6,%,table of label agreement,"7.6 million pixels, 14 sequences; most frequent other class: bedrock (2.1%); 2000 resamples of sequences"
+label_agreement_same_class_hole,95.4,,,%,table of label agreement,"0.05 million pixels, 1 sequences; most frequent other class: bedrock (4.6%); 2000 resamples of sequences"

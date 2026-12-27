@@ -1,0 +1,8 @@
+# Tables, figures and relieval (not training). Exact versions used for the check: requirements-tested.txt
+numpy>=1.22
+scipy>=1.8
+pandas>=1.5
+matplotlib>=3.6
+pycocotools>=2.0.6
+opencv-python-headless
+pytest>=7

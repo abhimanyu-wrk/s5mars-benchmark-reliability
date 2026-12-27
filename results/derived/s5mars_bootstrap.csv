@@ -1,0 +1,13 @@
+resampled,metric,contrast,ci95_low,ci95_high,ci90_low,ci90_high
+seeds and images,test_mask_AP,Base+W - Base,-0.1592,2.3851,0.0190,2.1458
+seeds and images,test_mask_AP,Base+MW - Base+W,-1.8344,0.9900,-1.5315,0.7881
+seeds and images,test_mask_AP,Base+MW - Base,-0.5293,1.8699,-0.2467,1.6608
+seeds and images,test_mask_AP_without_hole,Base+W - Base,-0.2551,0.9454,-0.1438,0.8483
+seeds and images,test_mask_AP_without_hole,Base+MW - Base+W,-0.9890,0.5538,-0.8575,0.4242
+seeds and images,test_mask_AP_without_hole,Base+MW - Base,-0.5734,0.7745,-0.4544,0.6571
+seeds and sols,test_mask_AP,Base+W - Base,-0.1639,2.4556,0.0044,2.1328
+seeds and sols,test_mask_AP,Base+MW - Base+W,-1.7809,1.0057,-1.4664,0.8002
+seeds and sols,test_mask_AP,Base+MW - Base,-0.5292,1.8904,-0.3153,1.6894
+seeds and sols,test_mask_AP_without_hole,Base+W - Base,-0.3277,0.9914,-0.2063,0.8781
+seeds and sols,test_mask_AP_without_hole,Base+MW - Base+W,-1.0431,0.5677,-0.8818,0.4515
+seeds and sols,test_mask_AP_without_hole,Base+MW - Base,-0.6116,0.8293,-0.4660,0.7059

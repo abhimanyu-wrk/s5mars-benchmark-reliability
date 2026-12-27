@@ -1,0 +1,1186 @@
+{
+ "search": {
+  "date": "2026-12-26",
+  "queries": [
+   {
+    "id": "OA1",
+    "source": "OpenAlex API /works",
+    "filter": "title_and_abstract.search:(Mars OR Martian) AND segmentation,from_publication_date:2021-01-01,to_publication_date:2021-12-31",
+    "hits": 31,
+    "retrieved": 31
+   },
+   {
+    "id": "OA1",
+    "source": "OpenAlex API /works",
+    "filter": "title_and_abstract.search:(Mars OR Martian) AND segmentation,from_publication_date:2022-01-01,to_publication_date:2022-12-31",
+    "hits": 48,
+    "retrieved": 48
+   },
+   {
+    "id": "OA1",
+    "source": "OpenAlex API /works",
+    "filter": "title_and_abstract.search:(Mars OR Martian) AND segmentation,from_publication_date:2023-01-01,to_publication_date:2023-12-31",
+    "hits": 51,
+    "retrieved": 51
+   },
+   {
+    "id": "OA1",
+    "source": "OpenAlex API /works",
+    "filter": "title_and_abstract.search:(Mars OR Martian) AND segmentation,from_publication_date:2024-01-01,to_publication_date:2024-12-31",
+    "hits": 49,
+    "retrieved": 49
+   },
+   {
+    "id": "OA1",
+    "source": "OpenAlex API /works",
+    "filter": "title_and_abstract.search:(Mars OR Martian) AND segmentation,from_publication_date:2025-01-01,to_publication_date:2025-12-31",
+    "hits": 66,
+    "retrieved": 66
+   },
+   {
+    "id": "OA1",
+    "source": "OpenAlex API /works",
+    "filter": "title_and_abstract.search:(Mars OR Martian) AND segmentation,from_publication_date:2026-01-01,to_publication_date:2026-12-26",
+    "hits": 113,
+    "retrieved": 113
+   },
+   {
+    "id": "OA2",
+    "source": "OpenAlex API /works",
+    "filter": "cites:W4394842018,from_publication_date:2021-01-01,to_publication_date:2026-12-26",
+    "hits": 36,
+    "retrieved": 36
+   },
+   {
+    "id": "OA3",
+    "source": "OpenAlex API /works",
+    "filter": "cites:W3195166614,from_publication_date:2021-01-01,to_publication_date:2026-12-26",
+    "hits": 143,
+    "retrieved": 143
+   },
+   {
+    "id": "AX1",
+    "source": "arXiv API",
+    "filter": "(abs:Mars OR abs:Martian OR ti:Mars OR ti:Martian) AND (abs:segmentation OR ti:segmentation) AND submittedDate:[202101010000 TO 202612262359]",
+    "hits": 82,
+    "retrieved": 82
+   }
+  ],
+  "hits_total": 619,
+  "unique_records_by_query": {
+   "OA1": 355,
+   "OA2": 36,
+   "OA3": 143,
+   "AX1": 82
+  },
+  "unique": 490,
+  "records_without_abstract": 55,
+  "excluded_without_abstract": 41
+ },
+ "screening": {
+  "decisions": {
+   "included": 29,
+   "duplicate": 1,
+   "excluded: full text": 17,
+   "full text not accessible to us": 51,
+   "excluded: title/abstract": 392
+  },
+  "reasons": [
+   {
+    "decision": "duplicate",
+    "reason": "arXiv version of record 234 (S5Mars)",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Attack on segmentation models, no model proposed or compared for its accuracy",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Bounding-box detection on mixed analog images",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Data pipeline, no segmentation result",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Image-level classification",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Images from Earth",
+    "n": 2
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Images from Earth and synthetic images",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Images from Mt. Etna (Earth analog)",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Images from Mt. Etna, a laboratory and a simulator (Earth/Moon analogs)",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Method for explaining predictions, no segmentation model proposed or compared",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Navigation planner driven by a vision-language model; no segmentation score on Mars images (text searched by keyword)",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "No segmentation score",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Orbital images",
+    "n": 2
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Project overview; repeats results of earlier studies without describing the experiments (judgment call)",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Segments the orbital image; rover panoramas only supply features (judgment call)",
+    "n": 1
+   },
+   {
+    "decision": "excluded: full text",
+    "reason": "Traversability prediction, no segmentation score",
+    "n": 1
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Classification or clustering of images or patches, no segmentation model",
+    "n": 7
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Conference abstract without full paper",
+    "n": 7
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Dataset, code or supplement record without a study text",
+    "n": 19
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Image enhancement, coding, depth, colorization or image generation",
+    "n": 6
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Images from Earth or a mock-up (Mars analog)",
+    "n": 4
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Landing hazard detection from descent images, elevation models or UAV images",
+    "n": 4
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Method or benchmark for general or Earth images; Mars images at most one of several test sets",
+    "n": 2
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Object detection with boxes",
+    "n": 2
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Orbital images or maps, not images taken on the surface",
+    "n": 80
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Other body (Moon, Europa, Titan)",
+    "n": 11
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Other data or topic in planetary science (seismic, radar, spectra, tectonics, meteorites); no segmentation of surface images",
+    "n": 26
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Review, survey or book chapter",
+    "n": 15
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Sample tubes, not terrain",
+    "n": 2
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Simulator or rendering tool without segmentation study",
+    "n": 2
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Software testing of neural networks",
+    "n": 4
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Surface robotics or vision with another aim (localization, traversability, mapping, language, view synthesis); no Mars segmentation model proposed or compared according to the abstract or title",
+    "n": 18
+   },
+   {
+    "decision": "excluded: title/abstract",
+    "reason": "Unrelated: not about segmenting images of Mars (acronym MARS, French \"mars\", medicine, engineering, Earth, or other)",
+    "n": 183
+   },
+   {
+    "decision": "full text not accessible to us",
+    "reason": "Eligibility unclear from title/abstract; no legally open copy found",
+    "n": 3
+   },
+   {
+    "decision": "full text not accessible to us",
+    "reason": "Eligible by title/abstract; labeled open access, but the server refused the automated download or was down; a person may be able to open it",
+    "n": 7
+   },
+   {
+    "decision": "full text not accessible to us",
+    "reason": "Eligible by title/abstract; no legally open copy found",
+    "n": 41
+   },
+   {
+    "decision": "included",
+    "reason": "Added by this search",
+    "n": 6
+   },
+   {
+    "decision": "included",
+    "reason": "In the table of 22 Dec 2026",
+    "n": 23
+   }
+  ]
+ },
+ "aggregates_29": {
+  "studies": 29,
+  "repeated_runs_segmentation": 6,
+  "states_single_run": 1,
+  "spread_shown": 5,
+  "significance_test": 1,
+  "interval_or_test_for_gain_over_best_competitor": 0,
+  "class_shares": 10,
+  "class_shares_test_set": 2,
+  "instance_counts_per_class": 0,
+  "instance_segmentation": 2,
+  "gains": {
+   "n": 19,
+   "median": 1.4,
+   "negative": 3,
+   "below_1": 6,
+   "below_2p6": 14,
+   "below_4p1": 18,
+   "below_4p2": 18,
+   "values": [
+    -21.41,
+    -0.9,
+    -0.83,
+    0.15,
+    0.93,
+    0.94,
+    1.11,
+    1.19,
+    1.4,
+    1.4,
+    1.55,
+    1.56,
+    2.0,
+    2.36,
+    2.7,
+    3.1,
+    3.24,
+    4.07,
+    4.5
+   ]
+  }
+ },
+ "multiclass_semantic_mIoU": {
+  "n": 11,
+  "median": 1.4,
+  "negative": 1,
+  "below_1": 4,
+  "below_2p6": 9,
+  "below_4p1": 11,
+  "below_4p2": 11,
+  "values": [
+   -0.83,
+   0.15,
+   0.93,
+   0.94,
+   1.19,
+   1.4,
+   1.4,
+   1.55,
+   1.56,
+   3.24,
+   4.07
+  ]
+ },
+ "sensitivity": {
+  "without_alkawi": {
+   "n": 18,
+   "median": 1.475,
+   "negative": 2,
+   "below_1": 5,
+   "below_2p6": 13,
+   "below_4p1": 17,
+   "below_4p2": 17,
+   "values": [
+    -0.9,
+    -0.83,
+    0.15,
+    0.93,
+    0.94,
+    1.11,
+    1.19,
+    1.4,
+    1.4,
+    1.55,
+    1.56,
+    2.0,
+    2.36,
+    2.7,
+    3.1,
+    3.24,
+    4.07,
+    4.5
+   ]
+  },
+  "lomashvili_vs_own_baseline_1p5": {
+   "n": 19,
+   "median": 1.4,
+   "negative": 3,
+   "below_1": 6,
+   "below_2p6": 15,
+   "below_4p1": 19,
+   "below_4p2": 19,
+   "values": [
+    -21.41,
+    -0.9,
+    -0.83,
+    0.15,
+    0.93,
+    0.94,
+    1.11,
+    1.19,
+    1.4,
+    1.4,
+    1.5,
+    1.55,
+    1.56,
+    2.0,
+    2.36,
+    2.7,
+    3.1,
+    3.24,
+    4.07
+   ]
+  },
+  "without_mockup_studies": {
+   "studies": 27,
+   "repeated_runs_segmentation": 6,
+   "states_single_run": 1,
+   "spread_shown": 5,
+   "significance_test": 1,
+   "interval_or_test_for_gain_over_best_competitor": 0,
+   "class_shares": 10,
+   "class_shares_test_set": 2,
+   "instance_counts_per_class": 0,
+   "instance_segmentation": 1,
+   "gains": {
+    "n": 18,
+    "median": 1.4,
+    "negative": 3,
+    "below_1": 6,
+    "below_2p6": 13,
+    "below_4p1": 17,
+    "below_4p2": 17,
+    "values": [
+     -21.41,
+     -0.9,
+     -0.83,
+     0.15,
+     0.93,
+     0.94,
+     1.11,
+     1.19,
+     1.4,
+     1.4,
+     1.55,
+     1.56,
+     2.0,
+     2.7,
+     3.1,
+     3.24,
+     4.07,
+     4.5
+    ]
+   }
+  }
+ },
+ "olivi": {
+  "quote": "Together with the performance differences between the algorithms, the p-values are also provided. They are evaluated using a paired t-test or a Wilcoxon test to determine whether the values are normally distributed. The difference is statistically significant if p < 0.05.",
+  "tested": "Adapters against the best fine-tuning strategy of the same U-Net, where the adapters are worse, and fused against unfused adapters (average p = 0.59)",
+  "not_stated": "what the paired samples are; number of trainings",
+  "gain_over_competitor_tested": false
+ },
+ "s5mars_miou": [
+  {
+   "source": "zhang2024s5mars, Table III, 100% labels, DeepLabV3+ with ResNet-50",
+   "values": {
+    "supervised": 75.04,
+    "U2PL": 78.6,
+    "proposed, semi-supervised": 80.15
+   }
+  },
+  {
+   "source": "dai2022segmarsvit, Table 5",
+   "values": {
+    "SegMarsViT": 78.22,
+    "SegFormer-B0": 79.05,
+    "DeepLabV3+ MobileNetV2": 69.5
+   },
+   "quote": "We achieve 78.22% in terms of mIoU"
+  },
+  {
+   "source": "lee2026nnmnet, Table II",
+   "values": {
+    "nnU-Net from scratch": 49.74
+   }
+  },
+  {
+   "source": "xiao2025imbalance, Table IV, 1/4 of the labels, own random split",
+   "values": {
+    "MBE": 68.28,
+    "AugSeg": 66.88
+   }
+  },
+  {
+   "source": "wu2026lifecycle, Table III, continual 5-1 setting",
+   "values": {
+    "proposed": 42.2
+   }
+  },
+  {
+   "source": "Li et al. 2026, 10.1109/LRA.2026.3693576, abstract only",
+   "values": {
+    "169 labeled images": 77.01,
+    "official fully supervised model": 83.5
+   }
+  },
+  {
+   "source": "purohit2025marsbench",
+   "values": null,
+   "note": "IoU for S5Mars only as plots (Figs. 35-41); no number in the text"
+  }
+ ],
+ "not_accessible": [
+  {
+   "record": 10,
+   "title": "Automatic Rocks Segmentation Based on Deep Learning for Planetary Rover Images",
+   "doi": "10.2514/1.i010925",
+   "year": 2021,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 45,
+   "title": "A hybrid attention semantic segmentation network for unstructured terrain on Mars",
+   "doi": "10.1016/j.actaastro.2022.08.002",
+   "year": 2022,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 66,
+   "title": "MRISNet:Deep-learning-based Martian instance segmentation against blur",
+   "doi": "10.1007/s12145-022-00890-9",
+   "year": 2022,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 71,
+   "title": "Mars Terrain Semantic Segmentation using Zhurong Rover Imagery Based on Transfer Learning of Historical Mission Data",
+   "doi": "10.1109/icosr57188.2022.00034",
+   "year": 2022,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 74,
+   "title": "MarsNet: Automated Rock Segmentation With Transformers for Tianwen-1 Mission",
+   "doi": "10.1109/lgrs.2022.3227338",
+   "year": 2022,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 79,
+   "title": "Multi-mission Terrain Classifier for Safe Rover Navigation and Automated Science",
+   "doi": "10.1109/aero53065.2022.9843615",
+   "year": 2022,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 93,
+   "title": "Semantic Segmentation on Martian Terrain for Navigation using Transformers",
+   "doi": "10.1109/icraie56454.2022.10054341",
+   "year": 2022,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 103,
+   "title": "A Mars Multi-terrain Simulator Using a Modular Terrain Construction Framework",
+   "doi": "10.1109/oncon60463.2023.10431105",
+   "year": 2023,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 112,
+   "title": "Autonomous Driving on Mars: Dataset and Models for Martian Terrain Segmentation",
+   "doi": "https://openalex.org/W7250678620",
+   "year": 2023,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 115,
+   "title": "CLOVER: Contrastive Learning for Onboard Vision-Enabled Robotics",
+   "doi": "10.2514/1.a35767",
+   "year": 2023,
+   "why": "Eligibility unclear from title/abstract; no legally open copy found"
+  },
+  {
+   "record": 141,
+   "title": "Mars terrain segmentation algorithm based on improved PSPNet",
+   "doi": "10.1117/12.2678653",
+   "year": 2023,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 142,
+   "title": "MarsFormer: Martian Rock Semantic Segmentation With Transformer",
+   "doi": "10.1109/tgrs.2023.3302649",
+   "year": 2023,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 143,
+   "title": "MarsScapes and UDAFormer: A Panorama Dataset and a Transformer-Based Unsupervised Domain Adaptation Framework for Martian Terrain Segmentation",
+   "doi": "10.1109/tgrs.2023.3343109",
+   "year": 2023,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 145,
+   "title": "Mobile-DeepRFB: A Lightweight Terrain Classifier for Automatic Mars Rover Navigation",
+   "doi": "10.1109/tase.2023.3340190",
+   "year": 2023,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 151,
+   "title": "RockFormer: A U-Shaped Transformer Network for Martian Rock Segmentation",
+   "doi": "10.1109/tgrs.2023.3235525",
+   "year": 2023,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 153,
+   "title": "Self-supervised Distillation for Computer Vision Onboard Planetary Robots",
+   "doi": "10.1109/aero55745.2023.10115598",
+   "year": 2023,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 161,
+   "title": "TSCA-Net: Mars terrain segmentation based on category attention",
+   "doi": "10.1117/12.3011483",
+   "year": 2023,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 165,
+   "title": "Uncertainty Estimation for Planetary Robotic Terrain Segmentation",
+   "doi": "10.1109/aero55745.2023.10115611",
+   "year": 2023,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 170,
+   "title": "3-D Semantic Terrain Reconstruction of Monocular Close-Up Images of Martian Terrains",
+   "doi": "10.1109/tgrs.2024.3378192",
+   "year": 2024,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 174,
+   "title": "A Comparison of the Performance of Human and Algorithmic Segmentations on Low-Contrast Martian Rock Images",
+   "doi": "10.83164/89070065",
+   "year": 2024,
+   "why": "Eligible by title/abstract; labeled open access, but the server refused the automated download or was down; a person may be able to open it"
+  },
+  {
+   "record": 186,
+   "title": "Automated Rock Detection From Mars Rover Image via Y-Shaped Dual-Task Network With Depth-Aware Spatial Attention Mechanism",
+   "doi": "10.1109/tgrs.2024.3371684",
+   "year": 2024,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 194,
+   "title": "Deep Learning based Semantic Segmentation for Mars Rover Terrain Classification",
+   "doi": "10.1109/isparo60631.2024.10687827",
+   "year": 2024,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 195,
+   "title": "Deep Learning based Terrain Classification of Mars Raw Images using UNet and FCN Models",
+   "doi": "10.23919/indiacom61295.2024.10498424",
+   "year": 2024,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 198,
+   "title": "EDR-TransUnet: Integrating Enhanced Dual Relation-Attention With Transformer U-Net for Multiscale Rock Segmentation on Mars",
+   "doi": "10.1109/tgrs.2024.3432533",
+   "year": 2024,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 203,
+   "title": "Improved Mars Terrain Segmentation in Terms of Style Transfer and Network Architecture",
+   "doi": "10.1007/s42405-023-00702-4",
+   "year": 2024,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 209,
+   "title": "Light4Mars: A lightweight transformer model for semantic segmentation on unstructured environment like Mars",
+   "doi": "10.1016/j.isprsjprs.2024.06.008",
+   "year": 2024,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 212,
+   "title": "MTSNet: Joint Feature Adaptation and Enhancement for Text-Guided Multi-view Martian Terrain Segmentation",
+   "doi": "10.1145/3664647.3681430",
+   "year": 2024,
+   "why": "Eligible by title/abstract; labeled open access, but the server refused the automated download or was down; a person may be able to open it"
+  },
+  {
+   "record": 224,
+   "title": "RSU-Net: An Attention U-Net for Martian Rock Segmentation",
+   "doi": "10.1088/1742-6596/2762/1/012001",
+   "year": 2024,
+   "why": "Eligible by title/abstract; labeled open access, but the server refused the automated download or was down; a person may be able to open it"
+  },
+  {
+   "record": 229,
+   "title": "Rock Segmentation of Real Martian Scenes Using Dual Attention Mechanism-Based U-Net",
+   "doi": "10.1007/978-981-99-9442-7_11",
+   "year": 2024,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 235,
+   "title": "Terrain classification and rock abundance analysis at Utopia Planitia using Zhurong image data based on deep learning algorithms",
+   "doi": "10.1016/j.jterra.2024.101022",
+   "year": 2024,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 313,
+   "title": "Reduced Image Classes in Modified U-Net for Mars Rover Navigation",
+   "doi": "10.47611/jsrhs.v14i1.8651",
+   "year": 2025,
+   "why": "Eligible by title/abstract; labeled open access, but the server refused the automated download or was down; a person may be able to open it"
+  },
+  {
+   "record": 317,
+   "title": "Rocknet: lightweight network for real-time segmentation of Martian rocks",
+   "doi": "10.1007/s11554-024-01619-1",
+   "year": 2025,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 318,
+   "title": "SOUL: A weakly supervised framework for Martian rock segmentation using scribble labels",
+   "doi": "10.1016/j.jag.2025.104998",
+   "year": 2025,
+   "why": "Eligible by title/abstract; labeled open access, but the server refused the automated download or was down; a person may be able to open it"
+  },
+  {
+   "record": 336,
+   "title": "TerSeg: A dual-branch semantic segmentation network for Mars terrain and autonomous path planning",
+   "doi": "10.1016/j.eswa.2025.126397",
+   "year": 2025,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 342,
+   "title": "Transformers vs CNNs: Enhancing Semantic Segmentation for Martian Terrain Classification",
+   "doi": "10.1109/isparo66239.2025.11436256",
+   "year": 2025,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 352,
+   "title": "A Federated Spatial Attention CNN for Predicting Surface Hazards on Mars via Distributed Rover Networks (FedSACNN)",
+   "doi": "10.1007/978-3-032-15764-5_32",
+   "year": 2026,
+   "why": "Eligibility unclear from title/abstract; no legally open copy found"
+  },
+  {
+   "record": 356,
+   "title": "A large-scale Martian rock dataset and a spatial-frequency dual-domain Mamba for Martian rock segmentation",
+   "doi": "10.1016/j.engappai.2026.116400",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 360,
+   "title": "AI-Driven Terrain Segmentation and Material Interaction Modeling for Extraterrestrial Landings",
+   "doi": "10.1007/978-3-032-09540-4_7",
+   "year": 2026,
+   "why": "Eligibility unclear from title/abstract; no legally open copy found"
+  },
+  {
+   "record": 363,
+   "title": "An interactive gated-attention network with dual streams for semantic understanding of Martian surface images",
+   "doi": "10.1016/j.actaastro.2026.01.002",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 368,
+   "title": "BiMars: bilateral heterogeneous network with cross-branch alignment for Martian terrain semantic segmentation",
+   "doi": "10.1088/1361-6501/aeb1e7",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 388,
+   "title": "Energy-Efficient Spiking Neural Network With Dual-Teacher Knowledge Distillation for Planetary Rock Segmentation",
+   "doi": "10.1109/tgrs.2026.3704163",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 391,
+   "title": "FCNN-Based Semantic Segmentation: Guidance and Autonomy of Spacecraft in Martian Terrain",
+   "doi": "10.1109/space70111.2026.11741545",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 394,
+   "title": "From Alpha to Omega: Lifecycle-Aware Forgetting Defense in Federated Continual Learning for Planetary Exploration",
+   "doi": "10.1109/2575-8411.2026.00061",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 426,
+   "title": "MarTA-Net: A Terrain-Aware U-Net Enhanced With Convolutional Block Attention Modules for Martian Surface Segmentation",
+   "doi": "10.1109/jiot.2026.3726564",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 429,
+   "title": "MarsGLF: A lightweight dual-branch and global-local feature fusion framework for Martian terrain segmentation",
+   "doi": "10.1016/j.spaceh.2026.100090",
+   "year": 2026,
+   "why": "Eligible by title/abstract; labeled open access, but the server refused the automated download or was down; a person may be able to open it"
+  },
+  {
+   "record": 435,
+   "title": "MarsUnet: An Adapter-Enhanced Attention Network for Martian Terrain Semantic Segmentation",
+   "doi": "10.1109/rusautocon69876.2026.11707407",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 444,
+   "title": "Onboard Visual Foundation Models for Mars Terrain Perception and Rover Navigation",
+   "doi": "https://openalex.org/W7254234729",
+   "year": 2026,
+   "why": "Eligible by title/abstract; labeled open access, but the server refused the automated download or was down; a person may be able to open it"
+  },
+  {
+   "record": 448,
+   "title": "Partially Binarized UNet for Real-Time Mars Terrain Segmentation on Edge Space Platforms",
+   "doi": "10.1109/space70111.2026.11742189",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 468,
+   "title": "Semantic-Guided Trajectory Prediction and Safe-Navigation for Martian Rover",
+   "doi": "10.1109/space70111.2026.11742136",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 481,
+   "title": "Three Percent is Enough: Semi-Supervised Martian Segmentation Labeling With Active Learning",
+   "doi": "10.1109/lra.2026.3693576",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  },
+  {
+   "record": 488,
+   "title": "WaveMars-LiteNet: A wavelet-based lightweight multi-scale network for Martian rock segmentation",
+   "doi": "10.1007/s42064-026-0328-2",
+   "year": 2026,
+   "why": "Eligible by title/abstract; no legally open copy found"
+  }
+ ],
+ "studies": [
+  {
+   "key": "zhang2024s5mars",
+   "study": "S5Mars",
+   "data": "S5Mars",
+   "task_metric": "Semantic, mIoU",
+   "gain": 1.55,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": "D",
+   "multi": 1,
+   "s5": 1
+  },
+  {
+   "key": "dai2022segmarsvit",
+   "study": "SegMarsViT",
+   "data": "S5Mars",
+   "task_metric": "Semantic, mIoU",
+   "gain": -0.83,
+   "runs": "3",
+   "spread_or_test": null,
+   "class_shares": null,
+   "multi": 1,
+   "s5": 1
+  },
+  {
+   "key": "xiao2025imbalance",
+   "study": "Xiao et al.",
+   "data": "S5Mars",
+   "task_metric": "Semantic, mIoU",
+   "gain": 1.4,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": "D",
+   "multi": 1,
+   "s5": 1
+  },
+  {
+   "key": "purohit2025marsbench",
+   "study": "Mars-Bench",
+   "data": "20 datasets",
+   "task_metric": "Several, IoU for S5Mars",
+   "gain": null,
+   "runs": "7",
+   "spread_or_test": "95% CI",
+   "class_shares": null,
+   "s5": 1
+  },
+  {
+   "key": "wu2026lifecycle",
+   "study": "Wu and Huang",
+   "data": "S5Mars",
+   "task_metric": "Continual semantic, mIoU",
+   "gain": 1.4,
+   "runs": "3",
+   "spread_or_test": "SD (class IoUs)",
+   "class_shares": null,
+   "multi": 1,
+   "s5": 1
+  },
+  {
+   "key": "lee2026nnmnet",
+   "study": "nnMNet",
+   "data": "SynMars-TW",
+   "task_metric": "Semantic, mIoU",
+   "gain": 1.56,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null,
+   "multi": 1,
+   "s5": 1
+  },
+  {
+   "key": "swan2021ai4mars",
+   "study": "AI4MARS",
+   "data": "AI4MARS",
+   "task_metric": "Semantic, accuracy",
+   "gain": null,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": "D"
+  },
+  {
+   "key": "goh2022lesslabels",
+   "study": "Goh et al.",
+   "data": "AI4MARS",
+   "task_metric": "Semantic, accuracy",
+   "gain": null,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": "T"
+  },
+  {
+   "key": "vincent2022mixeddomain",
+   "study": "Vincent et al.",
+   "data": "AI4MARS, M2020",
+   "task_metric": "Semantic, accuracy",
+   "gain": null,
+   "runs": "several",
+   "spread_or_test": "95% CI (sensitivity analysis)",
+   "class_shares": "R"
+  },
+  {
+   "key": "wang2023semimars",
+   "study": "Wang et al.",
+   "data": "AI4MARS",
+   "task_metric": "Semantic, mIoU",
+   "gain": 1.19,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": "T",
+   "multi": 1,
+   "note": "three runs with SD for classification only"
+  },
+  {
+   "key": "li2023siamese",
+   "study": "Li et al.",
+   "data": "Zhurong",
+   "task_metric": "Semantic, mIoU",
+   "gain": null,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null
+  },
+  {
+   "key": "wei2024lbnet",
+   "study": "LBNet",
+   "data": "Curiosity",
+   "task_metric": "Rock, mIoU",
+   "gain": -0.9,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null
+  },
+  {
+   "key": "li2025marsseg",
+   "study": "MarsSeg",
+   "data": "MSL-Seg",
+   "task_metric": "Semantic, mIoU",
+   "gain": 0.93,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null,
+   "multi": 1
+  },
+  {
+   "key": "ma2025depthformer",
+   "study": "DepthFormer",
+   "data": "DepthMars",
+   "task_metric": "Semantic, mIoU",
+   "gain": 0.15,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": "D",
+   "multi": 1
+  },
+  {
+   "key": "lin2025lissemars",
+   "study": "LisseMars",
+   "data": "SynMars-Air",
+   "task_metric": "Semantic, mIoU",
+   "gain": 4.07,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null,
+   "multi": 1
+  },
+  {
+   "key": "olivi2025adaptation",
+   "study": "Olivi et al.",
+   "data": "AI4MARS, MarsData",
+   "task_metric": "Semantic, accuracy",
+   "gain": null,
+   "runs": null,
+   "spread_or_test": "p values (see olivi)",
+   "class_shares": null
+  },
+  {
+   "key": "wang2026marsterrnet",
+   "study": "MarsTerrNet",
+   "data": "MarsTerr2024",
+   "task_metric": "Semantic, mIoU",
+   "gain": 3.24,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null,
+   "multi": 1
+  },
+  {
+   "key": "xu2026ecrnet",
+   "study": "ECRNet",
+   "data": "AI4MARS",
+   "task_metric": "Semantic, mIoU",
+   "gain": 0.94,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": "D",
+   "multi": 1
+  },
+  {
+   "key": "li2026maft",
+   "study": "MAFT",
+   "data": "TWMARS-V2",
+   "task_metric": "Rock, IoU",
+   "gain": 2.7,
+   "runs": "5",
+   "spread_or_test": "Violin plot",
+   "class_shares": null
+  },
+  {
+   "key": "li2026preference",
+   "study": "APAS",
+   "data": "Zhurong",
+   "task_metric": "Rock, IoU",
+   "gain": 2.0,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null
+  },
+  {
+   "key": "liu2026marsrockclip",
+   "study": "MarsRockCLIP",
+   "data": "MarsData-V2",
+   "task_metric": "Rock, mean Dice",
+   "gain": 3.1,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null
+  },
+  {
+   "key": "durai2026mantle",
+   "study": "MANTLE",
+   "data": "MSL Mastcam",
+   "task_metric": "Rock, IoU",
+   "gain": null,
+   "runs": "1",
+   "spread_or_test": null,
+   "class_shares": null
+  },
+  {
+   "key": "liu2026marsmtformer",
+   "study": "MarsMTFormer",
+   "data": "MarsScapes",
+   "task_metric": "Instance, mask AP",
+   "gain": 1.11,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null,
+   "inst": 1
+  },
+  {
+   "key": "wicki2024comparison",
+   "study": "Wicki et al.",
+   "data": "AI4MARS",
+   "task_metric": "Semantic, accuracy",
+   "gain": null,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null,
+   "new": 1,
+   "evidence": "Compares configurations of its own networks (accuracy 83.6%; 94.2% without unlabeled pixels). No runs, seeds, spread, test or class shares found."
+  },
+  {
+   "key": "wan2024ismrs",
+   "study": "ISMRS",
+   "data": "Simulated, mock-up",
+   "task_metric": "Rock instance, mask AP",
+   "gain": null,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null,
+   "inst": 1,
+   "new": 1,
+   "evidence": "YOLOv8s-seg trained on real mock-up images (825 train, 382 test) and rendered images; compares training data only, also on 65 Curiosity images. No runs, spread, shares or instance counts found. Preprint."
+  },
+  {
+   "key": "liu2025siathough",
+   "study": "SiaT-Hough",
+   "data": "Simulated, mock-up",
+   "task_metric": "Rock, mIoU",
+   "gain": 2.36,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null,
+   "new": 1,
+   "evidence": "Table 1: mIoU 78.37 vs 76.01 (YOLOv8) = +2.36; pixel accuracy measure AP(PA) 87.86 vs 84.74 (Mask R-CNN) = +3.12. The heading says instance segmentation, but the score is per pixel."
+  },
+  {
+   "key": "alkawi2025texture",
+   "study": "Alkawi et al.",
+   "data": "SynMars",
+   "task_metric": "Rock, F1",
+   "gain": -21.41,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": "D",
+   "new": 1,
+   "evidence": "Table 10, SynMars: best own F1 76.74 (Gabor filter) vs 98.15 (RockFormer) = -21.41. Table 11, MarsData-V2: 87.18 vs 98.77 = -11.59. The competitor scores are taken from earlier papers. Class shares: pie charts for the AI4MARS labels (rock 4.6%, sand 60.5%, other 34.9%); the unit (pixels or labels) is not stated."
+  },
+  {
+   "key": "lomashvili2026veins",
+   "study": "Lomashvili et al.",
+   "data": "ChemCam RMI",
+   "task_metric": "Vein, mIoU",
+   "gain": 4.5,
+   "runs": null,
+   "spread_or_test": null,
+   "class_shares": null,
+   "new": 1,
+   "evidence": "Table 2: CL-U-Net pretrained 80.1; own baselines U-Net pretrained 78.6 and U-Net 76.1; DINOv2 75.6; TextureCam 57.9. Gain over the best method of others +4.5; over the best own baseline +1.5. The calibration with a false discovery rate controls an error rate of the prediction; it does not test the gain. 55 images (40/10/5)."
+  },
+  {
+   "key": "shahin2026lunarfl",
+   "study": "LunarFL",
+   "data": "AI4MARS, lunar",
+   "task_metric": "Federated semantic, mIoU",
+   "gain": null,
+   "runs": "5",
+   "spread_or_test": "SD",
+   "class_shares": "D",
+   "new": 1,
+   "evidence": "\"Conditions carrying the principal claims use five seeds\" and the others three; Table 4: mean and SD over five seeds. 95% CI only for a fitted scaling exponent. Table 2: label fractions per client. Compares federation conditions, so there is no gain over a competitor. One of three clients is synthetic lunar imagery."
+  }
+ ]
+}

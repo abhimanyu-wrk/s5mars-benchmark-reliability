@@ -1,0 +1,22 @@
+key,relation,value,statement
+holm_min_p,>=,0.32,Holm-corrected p values of the six primary tests
+tost_p_1.0,=,0.053,"Equivalence test of Base+MW and Base+W, margin 1.0 pp"
+tost_p_1.5,=,0.009,"Equivalence test of Base+MW and Base+W, margin 1.5 pp"
+boot_images_ci95_low,=,-1.8,"Hierarchical bootstrap of Base+MW - Base+W, 95% interval"
+boot_images_ci95_high,=,1.0,"Hierarchical bootstrap of Base+MW - Base+W, 95% interval"
+boot_images_ci90_low,=,-1.53,"Hierarchical bootstrap of Base+MW - Base+W, 90% interval"
+boot_images_ci90_high,=,0.79,"Hierarchical bootstrap of Base+MW - Base+W, 90% interval"
+boot_sols_max_shift,<,0.1,Change of the 95% limits when sols are drawn instead of images
+sd_val,=,1.14,Pooled seed standard deviation of validation AP
+sd_test,=,0.62,Pooled seed standard deviation of class-mean test AP
+share_pairs_1pp_val,=,53,"Pairs of runs of one model that differ by at least 1 pp, validation (%)"
+share_pairs_1pp_test,=,25,"Pairs of runs of one model that differ by at least 1 pp, test (%)"
+hole_part_of_weighting_gain,=,0.70,Part of the gain of Base+W over Base that comes from hole (pp)
+spearman_val_test,=,0.28,Rank correlation of validation and test AP over 23 runs
+spearman_val_without_hole_test,=,0.68,The same with validation AP without hole
+first_result_val_gain,=,3.8,"Base+W - Base, seed 42, validation"
+seed42_test_gain,=,2.1,"Base+W - Base, seed 42, test"
+ai4mars_round1_AP,=,9.4,"AI4MARS mask AP, first round of labels"
+ai4mars_round2_AP,=,12.5,"AI4MARS mask AP, second round of labels"
+spearman_both_without_hole,=,0.37,Rank correlation of validation and test AP over 23 runs with hole left out of both
+share_pairs_1pp_test_without_hole,=,6,"The same share for test AP without hole (%), expected from the standard deviation (the paper quotes the observed share, 7%)"

@@ -1,0 +1,75 @@
+{
+ "run_id": "s5_Base_s123",
+ "configuration": "Base",
+ "legacy_id": "s5_VD_s123",
+ "cell": "VD",
+ "reported_in": "main; per-class; contrasts; transfer",
+ "dataset": "s5mars",
+ "architecture": "maskdino",
+ "backbone": "ResNet-50",
+ "seed": 123,
+ "modules": {
+  "texture": false,
+  "context": false,
+  "query_memory": false
+ },
+ "context_module_ffn": true,
+ "identity_initialization": false,
+ "grayscale_images": false,
+ "loss_weights": {
+  "scheme": "default",
+  "classification": 1.0,
+  "box": 1.0,
+  "mask": 1.0
+ },
+ "schedule": {
+  "optimizer": "AdamW",
+  "base_lr": 0.0001,
+  "weight_decay": 0.05,
+  "ims_per_batch": 8,
+  "warmup_iters": 1000,
+  "max_iter": 20000,
+  "lr_steps": [
+   14000,
+   18000
+  ],
+  "lr_gamma": 0.1,
+  "amp": true,
+  "val_period": 2000
+ },
+ "input": {
+  "train_crop": 512,
+  "lsj_scale": [
+   0.5,
+   1.5
+  ],
+  "test_short_side": 512,
+  "test_long_side_max": 640
+ },
+ "num_queries": 100,
+ "init_weights": "Mask DINO R50 COCO instance (maskdino_r50_50ep_300q_hid2048_3sd1_instance_maskenhanced_mask46.3ap_box51.7ap.pth)",
+ "init_weights_note": "85 tensors (4.9M parameters) have other shapes in this file and were not loaded; see ../README.md",
+ "selection": {
+  "metric": "mask AP",
+  "split": "val",
+  "selected_iteration": 18000,
+  "in_training_mask_AP": 56.2345,
+  "offline_mask_AP": 56.2345
+ },
+ "run_config": {
+  "run_id": "s5_Base_s123",
+  "dataset": "s5mars",
+  "seed": 123,
+  "ptpe": false,
+  "pgcp": false,
+  "ggce": false,
+  "amws": false,
+  "static_prior": false,
+  "w_det": 1.25,
+  "w_seg": 0.85,
+  "pgcp_ffn": true,
+  "smoke": false,
+  "arch": "maskdino",
+  "output_dir": "/kaggle/working/run_output"
+ }
+}

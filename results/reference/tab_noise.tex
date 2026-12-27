@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering
+\caption{Variation between training seeds by measure, over the 23 runs of the first series of Mask DINO models. Columns: pooled standard deviation; observed share of pairs of runs of the same configuration that differ by at least 1 pp (43 pairs); smallest true difference that a Welch test detects with 80\% power from five seeds per model; seeds per model needed to detect 1 pp.}
+\label{tab:noise}
+\begin{tabular}{lcccc}
+\hline\hline
+ & Seed standard & Pairs differing & Detectable with & Seeds to \\
+Measure & deviation (pp) & by $\geq1$ pp (\%) & five seeds (pp) & detect 1 pp \\
+\hline
+Validation AP & 1.14 & 49 & 2.4 & 22 \\
+\quad without \emph{hole} & 0.82 & 33 & 1.7 & 12 \\
+Class-mean AP & 0.62 & 26 & 1.3 & 8 \\
+\quad without \emph{hole} & 0.38 & 7 & 0.8 & 4 \\
+\quad natural terrain & 0.25 & 0 & 0.5 & 3 \\
+Void-aware AP & 0.55 & 21 & 1.2 & 7 \\
+mIoU, threshold-free & 1.22 & 58 & 2.6 & 25 \\
+\quad without \emph{hole} & 1.01 & 49 & 2.1 & 18 \\
+mIoU, $\tau=0.30$ & 1.96 & 63 & 4.1 & 62 \\
+\hline\hline
+\end{tabular}
+\end{table}

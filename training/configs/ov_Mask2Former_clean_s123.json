@@ -1,0 +1,79 @@
+{
+ "run_id": "ov_Mask2Former_clean_s123",
+ "configuration": "Mask2Former",
+ "cell": "M2F",
+ "reported_in": "overlap experiment",
+ "dataset": "s5mars",
+ "architecture": "mask2former",
+ "backbone": "ResNet-50",
+ "seed": 123,
+ "modules": {
+  "texture": false,
+  "context": false,
+  "query_memory": false
+ },
+ "context_module_ffn": true,
+ "identity_initialization": false,
+ "grayscale_images": false,
+ "loss_weights": {
+  "scheme": "default",
+  "classification": 1.0,
+  "box": null,
+  "mask": 1.0
+ },
+ "schedule": {
+  "optimizer": "AdamW",
+  "base_lr": 0.0001,
+  "weight_decay": 0.05,
+  "ims_per_batch": 8,
+  "warmup_iters": 1000,
+  "max_iter": 20000,
+  "lr_steps": [
+   14000,
+   18000
+  ],
+  "lr_gamma": 0.1,
+  "amp": true,
+  "val_period": 2000
+ },
+ "input": {
+  "train_crop": 512,
+  "lsj_scale": [
+   0.5,
+   1.5
+  ],
+  "test_short_side": 512,
+  "test_long_side_max": 640
+ },
+ "num_queries": 100,
+ "init_weights": "Mask2Former R50 COCO instance (maskformer2_R50_bs16_50ep, model_final_3c8ec9.pkl)",
+ "selection": {
+  "metric": "mask AP",
+  "split": "val",
+  "selected_iteration": 16000,
+  "in_training_mask_AP": 41.4671,
+  "offline_mask_AP": 41.4671
+ },
+ "run_config": {
+  "run_id": "ov_Mask2Former_clean_s123",
+  "dataset": "s5mars",
+  "seed": 123,
+  "ptpe": false,
+  "pgcp": false,
+  "ggce": false,
+  "amws": false,
+  "static_prior": false,
+  "w_det": 1.25,
+  "w_seg": 0.85,
+  "pgcp_ffn": true,
+  "smoke": false,
+  "arch": "mask2former",
+  "output_dir": "/kaggle/working/run_output",
+  "eval_splits": [
+   "s5mars_val",
+   "s5mars_test"
+  ],
+  "train_list": "clean"
+ },
+ "training_list": "../../splits/overlap/clean.json"
+}
