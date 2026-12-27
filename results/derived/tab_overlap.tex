@@ -1,6 +1,6 @@
 \begin{table}[ht]
 \centering
-\caption{Effect of training images from the test sols. Mask AP (\%) on the same test images after training on the \emph{clean} list, which shares no sol with them, and on the \emph{seen} lists of the same size and class counts, which contain other images from the test sols. YOLO11m-seg: five seeds, mean of the two test halves. Mask2Former: two seeds, second half only. Differences are in percentage points; for YOLO11m-seg with 95\% $t$ intervals over seeds, for Mask2Former one value per seed. The last column of each block is the 95\% bootstrap interval over seeds and test sols together (the plan names class-mean AP and AP without \emph{hole}; the row for natural terrain and the intervals for Mask2Former were added later). YOLO11m-seg uses an input of 512 pixels (longer side) in this experiment.}
+\caption{Effect of training images from the test sols. Mask AP (\%) on the same test images after training on the \emph{clean} list, which shares no sol with them, and on the \emph{seen} lists of the same size and class counts, which contain other images from the test sols. YOLO11m-seg: five seeds, mean of the two test halves. Mask2Former: two seeds, second half only. Differences are in percentage points; for YOLO11m-seg with 95\% $t$ intervals over seeds, for Mask2Former one value per seed. The last column of each block is the 95\% bootstrap interval over seeds and test sols together (the plan names class-mean AP and AP without \emph{hole}; the row for the natural classes and the intervals for Mask2Former were added later). YOLO11m-seg uses an input of 512 pixels (longer side) in this experiment.}
 \label{tab:overlap}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{lcccccccc}
@@ -10,14 +10,14 @@ Measure & Clean & Seen & Difference & Seeds and sols & Clean & Seen & Difference
 \hline
 Class-mean AP & 35.7 & 39.9 & $+4.2$ ($+2.8$, $+5.6$) & ($+1.7$, $+7.0$) & 38.3 & 47.7 & $+9.3$, $+9.6$ & ($+5.2$, $+13.3$) \\
 \quad without \emph{hole} & 39.4 & 42.4 & $+3.0$ ($+2.0$, $+4.0$) & ($+0.8$, $+5.2$) & 43.0 & 47.3 & $+3.9$, $+4.6$ & ($+1.3$, $+7.6$) \\
-\quad natural terrain (six classes) & 41.0 & 42.4 & $+1.4$ ($+0.5$, $+2.3$) & ($+0.4$, $+2.2$) & 44.9 & 47.1 & $+2.1$, $+2.3$ & ($+1.1$, $+3.4$) \\
+\quad natural classes (six) & 41.0 & 42.4 & $+1.4$ ($+0.5$, $+2.3$) & ($+0.4$, $+2.2$) & 44.9 & 47.1 & $+2.1$, $+2.3$ & ($+1.1$, $+3.4$) \\
 \quad \emph{Hole} & 5.8 & 20.0 & $+14.1$ ($+7.4$, $+20.9$) & -- & 0.5 & 51.4 & $+52.5$, $+49.3$ & -- \\
 \quad \emph{Trace} & 4.7 & 21.1 & $+16.4$ ($+11.7$, $+21.0$) & -- & 7.9 & 30.6 & $+22.4$, $+23.0$ & -- \\
 \hline
 Class-mean AP, images with $\geq10\%$ visible & 34.4 & 40.3 & $+5.9$ ($+4.8$, $+7.1$) & -- & 37.1 & 47.4 & $+9.8$, $+10.8$ & -- \\
 Class-mean AP, other images & 38.5 & 40.1 & $+1.6$ ($-1.8$, $+5.0$) & -- & 39.7 & 46.0 & $+6.5$, $+6.1$ & -- \\
-\quad natural terrain, $\geq10\%$ visible & 39.7 & 41.5 & $+1.9$ ($+1.1$, $+2.7$) & -- & 42.9 & 45.3 & $+1.9$, $+3.0$ & -- \\
-\quad natural terrain, other images & 44.0 & 44.7 & $+0.6$ ($-0.6$, $+1.9$) & -- & 49.0 & 50.6 & $+2.8$, $+0.4$ & -- \\
+\quad natural classes, $\geq10\%$ visible & 39.7 & 41.5 & $+1.9$ ($+1.1$, $+2.7$) & -- & 42.9 & 45.3 & $+1.9$, $+3.0$ & -- \\
+\quad natural classes, other images & 44.0 & 44.7 & $+0.6$ ($-0.6$, $+1.9$) & -- & 49.0 & 50.6 & $+2.8$, $+0.4$ & -- \\
 \hline\hline
 \end{tabular}}
 \end{table}

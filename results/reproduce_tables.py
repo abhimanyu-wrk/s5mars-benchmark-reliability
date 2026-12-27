@@ -29,18 +29,19 @@ CONTRASTS = [("Base+W", "Base"), ("Base+M", "Base"), ("Base+MW", "Base+W"), ("Ba
 PRIMARY_CONTRASTS = [CONTRASTS[i] for i in (0, 2, 3)]
 AP, XS = "test_mask_AP", "xs_ai4_mIoU_qm"          # the two primary measures
 NO_HOLE, HOLE, WEIGHTED = "test_mask_AP_without_hole", "test_mask_AP[hole]", "test_mask_AP_instance_weighted"
+SIX = "test_mask_AP_six_frequent"                 # sky, ridge, soil, sand, bedrock, rock; derived columns are added by derive()
+GROUND = "test_mask_AP_ground"                     # soil, sand, bedrock, rock
 MAIN = [("Validation AP", "val_mask_AP"), ("Class-mean AP", AP), (r"\quad AP without \emph{hole}", NO_HOLE), (r"\quad \emph{Hole} AP", HOLE),
-        ("Instance-weighted AP", WEIGHTED), ("Void-aware AP", "test_voidaware_mask_AP"), ("Box AP", "test_box_AP"),
+        (r"\quad Natural-class AP", SIX), (r"\quad Ground-class AP", GROUND), ("Instance-weighted AP", WEIGHTED), ("Void-aware AP", "test_voidaware_mask_AP"), ("Box AP", "test_box_AP"),
         (r"mIoU, $\tau=0.30$", "test_mIoU_tau0.30"), ("mIoU, threshold-free", "test_mIoU_qm"),
         (r"PQ, score $\geq0.3$", "test_PQ_thr0.30"), (r"PQ, score $\geq0.5$", "test_PQ_thr0.50")]
-SIX = "test_mask_AP_six_frequent"                 # sky, ridge, soil, sand, bedrock, rock; derived columns are added by derive()
 CONTRAST_ROWS = [("Validation AP", "val_mask_AP"), (r"Class-mean AP$^{\ast}$", AP), (r"\quad AP without \emph{hole}", NO_HOLE),
-                 (r"\quad natural-terrain AP", SIX), ("Void-aware AP", "test_voidaware_mask_AP"), (r"Cross-sensor mIoU$^{\ast}$", XS)]
+                 (r"\quad Natural-class AP", SIX), ("Void-aware AP", "test_voidaware_mask_AP"), (r"Cross-sensor mIoU$^{\ast}$", XS)]
 MORE_ROWS = [x for x in MAIN if x[1] == WEIGHTED or "mIoU" in x[1] or "PQ" in x[1]]
 NOISE_ROWS = [("Validation AP", "val_mask_AP"), (r"\quad without \emph{hole}", "val_mask_AP_without_hole"), ("Class-mean AP", AP), (r"\quad without \emph{hole}", NO_HOLE),
-              (r"\quad natural terrain", SIX), ("Void-aware AP", "test_voidaware_mask_AP"), ("mIoU, threshold-free", "test_mIoU_qm"),
-              (r"\quad without \emph{hole}", "test_mIoU_qm_without_hole"), (r"mIoU, $\tau=0.30$", "test_mIoU_tau0.30")]
-FACTOR_ROWS = [("Validation AP", "val_mask_AP"), ("Class-mean AP", AP), (r"\quad AP without \emph{hole}", NO_HOLE), (r"\quad natural-terrain AP", SIX),
+              (r"\quad natural classes", SIX), ("Void-aware AP", "test_voidaware_mask_AP"), ("mIoU, threshold-free", "test_mIoU_qm"),
+              (r"\quad without \emph{hole}", "test_mIoU_qm_without_hole"), (r"\quad natural classes", "test_mIoU_qm_natural"), (r"mIoU, $\tau=0.30$", "test_mIoU_tau0.30")]
+FACTOR_ROWS = [("Validation AP", "val_mask_AP"), ("Class-mean AP", AP), (r"\quad AP without \emph{hole}", NO_HOLE), (r"\quad Natural-class AP", SIX),
                ("Void-aware AP", "test_voidaware_mask_AP"), ("mIoU, threshold-free", "test_mIoU_qm")]
 B, BW, BMW = "Base", "Base+W", "Base+MW"
 CONTROLS = [(B, 42, B), (BW, 42, BW), ("Base+M", 42, "Base+M"), (BMW, 42, BMW)] + [(c, 42, c.replace(" x", r" $\times").replace(" only", "$ only")) for c in (
@@ -58,8 +59,8 @@ def load(name):
 def derive(rows):
     """Add class averages that are not columns of the CSV file."""
     for r in rows:
-        for new, pre, n in ((SIX, "test_mask_AP", 6), ("val_mask_AP_without_hole", "val_mask_AP", 8), ("test_mIoU_qm_without_hole", "test_IoU_qm", 8)):
-            x = [r["%s[%s]" % (pre, c)] for c in CLASSES[:n]]
+        for new, pre, n in ((SIX, "test_mask_AP", 6), ("val_mask_AP_without_hole", "val_mask_AP", 8), ("test_mIoU_qm_without_hole", "test_IoU_qm", 8), ("test_mIoU_qm_natural", "test_IoU_qm", 6), (GROUND, "test_mask_AP", 4)):
+            x = [r["%s[%s]" % (pre, c)] for c in (CLASSES[2:6] if new == GROUND else CLASSES[:n])]
             r[new] = "" if "" in x else str(np.mean([float(v) for v in x]))
     return rows
 
@@ -179,8 +180,8 @@ def tab_iou(s5):
 def tab_controls(s5):
     m = ["val_mask_AP", AP, NO_HOLE, HOLE, WEIGHTED, "test_mIoU_qm", XS]
     f = lambda x: "--" if x is None else "%.1f" % x
-    return [row("", "", "Validation", "Class-mean", "AP without", r"\emph{Hole}", "Instance-", "mIoU, query-", "Cross-sensor"),
-            row("Run", "Seed", "AP", "AP", r"\emph{hole}", "AP", "weighted AP", "marginal", "mIoU")] + [row(lab, str(s), *(f(s5.one(c, s, k)) for k in m)) for c, s, lab in CONTROLS]
+    return [row("", "", "Validation", "Class-mean", "AP without", r"\emph{Hole}", "Instance-", "mIoU, threshold-", "Cross-sensor"),
+            row("Run", "Seed", "AP", "AP", r"\emph{hole}", "AP", "weighted AP", "free", "mIoU")] + [row(lab, str(s), *(f(s5.one(c, s, k)) for k in m)) for c, s, lab in CONTROLS]
 
 
 def tab_transfer(s5):

@@ -1,12 +1,12 @@
 \begin{table}[ht]
 \centering
-\caption{Single runs for the controls, with the seed-42 runs of the four configurations for reference (\%). Differences below about 1.7 pp in class-mean AP are within the variation expected between two runs of the same model.}
+\caption{Control runs (one seed each, except where two are listed), with the seed-42 runs of the four configurations for reference (\%). Differences below about 1.7 pp in class-mean AP are within the variation expected between two runs of the same model.}
 \label{tab:controls}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{lcccccccc}
 \hline\hline
- & & Validation & Class-mean & AP without & \emph{Hole} & Instance- & mIoU, query- & Cross-sensor \\
-Run & Seed & AP & AP & \emph{hole} & AP & weighted AP & marginal & mIoU \\
+ & & Validation & Class-mean & AP without & \emph{Hole} & Instance- & mIoU, threshold- & Cross-sensor \\
+Run & Seed & AP & AP & \emph{hole} & AP & weighted AP & free & mIoU \\
 \hline
 Base & 42 & 52.6 & 45.7 & 48.0 & 27.9 & 35.9 & 77.6 & 36.8 \\
 Base+W & 42 & 56.4 & 47.8 & 48.8 & 39.8 & 35.8 & 77.7 & 35.9 \\

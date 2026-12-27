@@ -60,3 +60,13 @@ label_agreement_same_class_rock,64.5,53.6,73.6,%,table of label agreement,"20 mi
 label_agreement_same_class_rover,95.1,89.3,99.2,%,table of label agreement,"0.9 million pixels, 8 sequences; most frequent other class: bedrock (4.6%); 2000 resamples of sequences"
 label_agreement_same_class_trace,97.5,93.2,99.6,%,table of label agreement,"7.6 million pixels, 14 sequences; most frequent other class: bedrock (2.1%); 2000 resamples of sequences"
 label_agreement_same_class_hole,95.4,,,%,table of label agreement,"0.05 million pixels, 1 sequences; most frequent other class: bedrock (4.6%); 2000 resamples of sequences"
+label_iou_rock_labeled_in_both_frames,47.6,36.6,58.2,%,choosing a model family,IoU of the two label maps on shared ground; resampled sequences
+share_soldisjoint_test_within_5m_of_clean_position_lower,57.1,,,%,audit of the lists,NASA rover waypoints; every assignment of images to positions of the sol
+share_soldisjoint_test_within_5m_of_clean_position_upper,84.2,,,%,audit of the lists,NASA rover waypoints; most favorable assignment
+overlap_effect_yolo_without_rocknest_natural,1.21,0.33,2.09,pp,effect of training images from the test sols,"AP(seen) - AP(clean), test images outside sols 55 to 100; t interval over five seeds"
+overlap_effect_yolo_without_rocknest_ground,0.98,0.43,1.54,pp,effect of training images from the test sols,"AP(seen) - AP(clean), test images outside sols 55 to 100; t interval over five seeds"
+overlap_effect_yolo_without_rocknest_class_mean,2.20,1.09,3.30,pp,effect of training images from the test sols,"AP(seen) - AP(clean), test images outside sols 55 to 100; t interval over five seeds"
+seed_share_rover_trace_hole_first_series,90,80,100,%,three rare classes dominate the noise,Share of the three classes together in the seed variance of class-mean test AP; resampled seeds
+seed_share_rover_trace_hole_Base-full,90,66,140,%,three rare classes dominate the noise,Share of the three classes together in the seed variance of class-mean test AP; resampled seeds
+seed_share_rover_trace_hole_Mask2Former,66,49,97,%,three rare classes dominate the noise,Share of the three classes together in the seed variance of class-mean test AP; resampled seeds
+seed_share_rover_trace_hole_YOLO11m-seg,72,31,93,%,three rare classes dominate the noise,Share of the three classes together in the seed variance of class-mean test AP; resampled seeds
