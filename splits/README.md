@@ -18,9 +18,10 @@ Each split uses all 6,000 images once.
 `dedup` and `dedup_tail` remove repeated images only. Their lists still share most sols, and many test frames partly show
 ground that is also visible in a training frame. The 200 unlisted images are simpler than the rest (11.6 against 16.6 labeled
 instances per image, one quarter to one third of the usual `rock` count), so the `dedup` validation set is not a miniature of
-the test set: scores on the two are not interchangeable. Use `soldisjoint` when that matters. It separates days, **not sites**: the rover often stays at one place for many sols. According to the
-published rover positions (NASA waypoints of the traverse), about 80% of its test images were taken from a position from which the
-training list also has images, taken on other sols. Scores at places the rover has never visited may be lower. Its test set is new, so its scores are
+the test set: scores on the two are not interchangeable. Use `soldisjoint` when that matters. It separates days, **not sites**: the rover often stays at one place for many sols. According to
+published rover positions (NASA waypoints of the traverse), between 57% and 84% of its test images were taken within 5 m of a position
+from which the training list also has images, taken on other sols. The range is wide because the file names do not tell whether an image
+from a sol with a drive was taken before or after the drive. Scores at places the rover has never visited may be lower. Its test set is new, so its scores are
 not comparable with published S5Mars results, and models trained on the official list must be retrained for it.
 
 ## Lists of the overlap experiment (`overlap/`)
