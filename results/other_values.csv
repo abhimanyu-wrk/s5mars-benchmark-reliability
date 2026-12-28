@@ -83,3 +83,7 @@ overlap_effect_mask2former_without_rocknest_natural_s123,1.66,,,pp,effect of tra
 overlap_mask2former_threshold_free_miou_change,14.2,9.1,19.5,pp,effect of training images from the test sols,"half 2, from 58.9 (clean) to 73.1 (seen1); seeds and sols resampled"
 overlap_effect_yolo_natural_more_than_5m,1.1,0.3,2.0,pp,effect of training images from the test sols,126 test images surely more than 5 m from any clean training position; t interval over five seeds
 overlap_effect_yolo_natural_other_images,1.5,0.6,2.3,pp,effect of training images from the test sols,the other 673 test images; t interval over five seeds
+seeds_and_sols_interval_Mask2Former-Base+W,1.48,-0.74,3.37,pp,ranking of the model families,"class-mean test AP; seeds and test sols resampled, 2000 resamples"
+seeds_and_sols_interval_Base-full-Mask2Former,1.06,-0.67,2.97,pp,ranking of the model families,"class-mean test AP; seeds and test sols resampled, 2000 resamples"
+seeds_and_sols_interval_Base-full-Base,3.54,1.17,5.80,pp,ranking of the model families,"class-mean test AP; seeds and test sols resampled, 2000 resamples"
+overlap_mask2former_threshold_free_miou_natural_change,2.3,-2.6,6.7,pp,effect of training images from the test sols,"half 2, mean over six natural classes; seeds and sols resampled"

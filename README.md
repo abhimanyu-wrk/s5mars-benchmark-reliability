@@ -49,13 +49,14 @@ python results/reproduce_tables.py --check
 for f in pairings power variance holes_matrix valtest threshold overlap; do python results/figures/fig_$f.py; done
 ```
 
-The check rebuilds every row of eleven tables from the CSV files and compares it, digit by digit, with the LaTeX tables in
+The check rebuilds every row of twelve tables from the CSV files and compares it, digit by digit, with the LaTeX tables in
 `results/reference/`. It also recomputes 21 statistics quoted in the text. Numbers of the paper that need detections, images or
 training logs are listed with their intervals in `results/other_values.csv`; the scripts here do not recompute them.
 
 | Table in the paper | Reference file | Source |
 |---|---|---|
 | Results on S5Mars | `tab_main.tex` | `s5mars_runs.csv` |
+| Further measures on S5Mars | `tab_main_more.tex` | `s5mars_runs.csv` |
 | Differences between configurations | `tab_contrasts.tex` | `s5mars_runs.csv` |
 | Differences for further measures | `tab_contrasts_more.tex` | `s5mars_runs.csv` |
 | Factorial analysis | `tab_factorial.tex` | `s5mars_runs.csv` |
@@ -68,6 +69,9 @@ training logs are listed with their intervals in `results/other_values.csv`; the
 | SynMars-TW (only in this package, not in the paper) | `tab_synmars.tex` | `synmars_runs.csv` |
 | Effect of training images from the sols of the test images | `tab_overlap.tex` | `s5mars_overlap_runs.csv`; made and compared by `figures/fig_overlap.py` |
 | Control for the number of sols | `tab_even.tex` | `s5mars_overlap_runs.csv`; made and compared by `tab_even.py` |
+| Overlap experiment, main table | `tab_effect.tex` | the values of `tab_overlap.tex` and `tab_even.tex`, and rows without Rocknest from `other_values.csv`; not part of a check |
+| Share of each class in the seed variance | `tab_shares.tex` | `other_values.csv` and `figures/data/variance_shares.csv`; not part of a check |
+| Overlap experiment, terrain maps of Mask2Former | `tab_miou.tex` | `s5mars_overlap_iou.csv`; not part of a check |
 | Sensitivity of the contrasts | `tab_sensitivity.tex` | `s5mars_sensitivity_*.csv`; made by `tab_sensitivity.py`, not part of `--check` |
 | Published and corrected S5Mars lists | none | `splits/`; not part of this check |
 | Agreement of two labels of the same ground | none | needs the images: `audit/label_agreement.py`; values in `other_values.csv` |
@@ -87,6 +91,8 @@ experiment YOLO11m-seg has five seeds and Mask2Former two.
 | Mean IoU and score threshold | `fig_threshold.py`, from the run table |
 | Example images, *hole* instances, repeated labels, terrain maps | not included: they need the images, and the terrain maps also need the checkpoints |
 | Model diagram | not included (drawing) |
+
+Most of these tables and some of the figures are in the supplement of the paper.
 
 ## Recompute measures from detections
 

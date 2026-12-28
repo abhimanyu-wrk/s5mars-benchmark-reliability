@@ -13,7 +13,7 @@ def mde(n):
 
 
 N = np.arange(3, 31); K = np.array([mde(n) for n in N])
-MET = [("qm", "Threshold-free mIoU", "#4a4a4a", "-"), ("test", "Class-mean AP", "#6a4ce2", "-"), ("nohole", "AP without $\\it{hole}$", "#b8860b", "--"), ("iw", "Instance-weighted AP", "#0f7f8c", "-.")]
+MET = [("qm", "Threshold-free mIoU", "#4a4a4a", "-"), ("test", "Class-mean AP", "#6a4ce2", "-"), ("nohole", "AP without $\\it{hole}$", "#b8860b", "--"), ("nat", "Natural-class AP", "#0f7f8c", "-.")]
 fig, ax = plt.subplots(figsize=(5, 2.8)); fig.subplots_adjust(left=.1, right=.7, top=.97, bottom=.155)
 ax.set_xscale("log"); ax.set_yscale("log"); ax.set_axisbelow(True); ax.grid(axis="y", color=GRID, lw=.5)
 ax.axvline(5, color=INK2, lw=.8, ls=(0, (6, 4)), zorder=1); ax.text(5.12, 6.6, "$n=5$ (this study)", fontsize=8.5, color=INK, va="center")

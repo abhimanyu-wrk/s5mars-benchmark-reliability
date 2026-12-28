@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering
+\caption{Effect of training images from the test sols on mask AP. Values after training on the clean list (\%) and changes with the seen and even lists (percentage points). YOLO11m-seg: mean of the two test halves, five seeds, 95\% CIs paired by seed. Mask2Former: second half only, one value for each of two seeds (42, 123). In this experiment the longer side of the input of YOLO11m-seg is 512 pixels, against 576 pixels elsewhere. The last two rows leave out the test images from Rocknest.}
+\label{tab:effect}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\hline\hline
+ & \multicolumn{3}{c}{YOLO11m-seg} & \multicolumn{2}{c}{Mask2Former} \\
+Measure & Clean & Seen $-$ clean & Even $-$ clean & Clean & Seen $-$ clean \\
+\hline
+Class-mean AP & 35.7 & $+4.2$ ($+2.8$, $+5.6$) & $+4.2$ ($+3.5$, $+5.0$) & 38.3 & $+9.3$, $+9.6$ \\
+\quad without \emph{hole} & 39.4 & $+3.0$ ($+2.0$, $+4.0$) & $+3.2$ ($+2.5$, $+4.0$) & 43.0 & $+3.9$, $+4.6$ \\
+\quad natural classes & 41.0 & $+1.4$ ($+0.5$, $+2.3$) & $+1.6$ ($+1.2$, $+1.9$) & 44.9 & $+2.1$, $+2.3$ \\
+\quad \emph{Trace} & 4.7 & $+16.4$ ($+11.7$, $+21.0$) & $+16.8$ ($+13.3$, $+20.4$) & 7.9 & $+22.4$, $+23.0$ \\
+\quad \emph{Hole} & 5.8 & $+14.1$ ($+7.4$, $+20.9$) & $+12.0$ ($+5.5$, $+18.5$) & 0.5 & $+52.5$, $+49.3$ \\
+\hline
+Class-mean AP without Rocknest & 37.6 & $+2.2$ ($+1.1$, $+3.3$) & $+2.8$ ($+1.8$, $+3.8$) & 39.1 & $+3.6$, $+3.3$ \\
+\quad natural classes & 42.3 & $+1.2$ ($+0.3$, $+2.1$) & $+1.5$ ($+1.2$, $+1.8$) & 45.9 & $+2.5$, $+1.7$ \\
+\hline\hline
+\end{tabular}}
+\end{table}

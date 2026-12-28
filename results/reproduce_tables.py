@@ -37,6 +37,7 @@ MAIN = [("Validation AP", "val_mask_AP"), ("Class-mean AP", AP), (r"\quad AP wit
         (r"PQ, score $\geq0.3$", "test_PQ_thr0.30"), (r"PQ, score $\geq0.5$", "test_PQ_thr0.50")]
 CONTRAST_ROWS = [("Validation AP", "val_mask_AP"), (r"Class-mean AP$^{\ast}$", AP), (r"\quad AP without \emph{hole}", NO_HOLE),
                  (r"\quad Natural-class AP", SIX), ("Void-aware AP", "test_voidaware_mask_AP"), (r"Cross-sensor mIoU$^{\ast}$", XS)]
+FURTHER = [x for x in MAIN if x[1] in (GROUND, WEIGHTED, "test_box_AP") or "PQ" in x[1]]      # these rows are in the supplement (tab_main_more)
 MORE_ROWS = [x for x in MAIN if x[1] == WEIGHTED or "mIoU" in x[1] or "PQ" in x[1]]
 NOISE_ROWS = [("Validation AP", "val_mask_AP"), (r"\quad without \emph{hole}", "val_mask_AP_without_hole"), ("Class-mean AP", AP), (r"\quad without \emph{hole}", NO_HOLE),
               (r"\quad natural classes", SIX), ("Void-aware AP", "test_voidaware_mask_AP"), ("mIoU, threshold-free", "test_mIoU_qm"),
@@ -97,8 +98,8 @@ def pfmt(p):
     return "$<$0.001" if p < 0.001 else "%.3f" % p if p < 0.1 else "%.2f" % p
 
 
-def tab_main(s5):
-    return [row("", *map(tex, MODELS)), row("Seeds", *(str(len(s5.values(c, AP))) for c in MODELS))] + [row(lab, *(ms(s5.values(c, m)) for c in MODELS)) for lab, m in MAIN]
+def tab_main(s5, further=False):
+    return [row("", *map(tex, MODELS)), row("Seeds", *(str(len(s5.values(c, AP))) for c in MODELS))] + [row(lab, *(ms(s5.values(c, m)) for c in MODELS)) for lab, m in MAIN if ((lab, m) in FURTHER) == further]
 
 
 def tab_perclass(s5):
@@ -288,7 +289,7 @@ def main():
     ap.add_argument("--reference", default=os.path.join(HERE, "reference"))
     a = ap.parse_args()
     s5 = Runs(derive(load("s5mars_runs.csv")))
-    T = dict(tab_main=tab_main(s5), tab_contrasts=tab_contrasts(s5), tab_perclass=tab_perclass(s5), tab_cost=tab_cost(), tab_controls=tab_controls(s5),
+    T = dict(tab_main=tab_main(s5), tab_main_more=tab_main(s5, True), tab_contrasts=tab_contrasts(s5), tab_perclass=tab_perclass(s5), tab_cost=tab_cost(), tab_controls=tab_controls(s5),
              tab_transfer=tab_transfer(s5), tab_synmars=tab_synmars(), tab_contrasts_more=tab_contrasts(s5, MORE_ROWS), tab_noise=tab_noise(s5),
              tab_factorial=tab_factorial(s5), tab_iou=tab_iou(s5))
     boot = bootstrap(s5)

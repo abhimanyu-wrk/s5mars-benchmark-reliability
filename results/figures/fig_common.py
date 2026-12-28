@@ -37,7 +37,8 @@ def runs():
     """All S5Mars runs; the columns val, test, nohole, iw and qm are short names of the measures in the figures."""
     d = pd.read_csv(os.path.join(HERE, "..", "s5mars_runs.csv"))
     short = dict(val="val_mask_AP", test="test_mask_AP", nohole="test_mask_AP_without_hole", iw="test_mask_AP_instance_weighted", qm="test_mIoU_qm")
-    return pd.concat([d, pd.DataFrame({k: d[v] for k, v in short.items()})], axis=1)
+    nat = d[["test_mask_AP[%s]" % c for c in CLS[:6]]].mean(axis=1)      # mean over the six natural classes
+    return pd.concat([d, pd.DataFrame({**{k: d[v] for k, v in short.items()}, "nat": nat})], axis=1)
 
 
 def welch(a, b):

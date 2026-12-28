@@ -4,6 +4,7 @@
 |---|---|
 | `s5mars_runs.csv` | 53 runs trained with the published S5Mars lists: 23 runs of the five Mask DINO configurations of the first series, 5 of Base-full, 5 of Mask2Former, 5 of YOLO11m-seg (input 576), 15 controls |
 | `s5mars_overlap_runs.csv` | 29 runs of the overlap experiment, one row per run and set of test images (see below) |
+| `s5mars_overlap_iou.csv` | IoU per class of the threshold-free terrain maps of the four Mask2Former runs of the overlap experiment, second test half (`h2`), with and without the images from Rocknest (sols 55 to 100) |
 | `s5mars_cleanval_runs.csv` | 27 of the first 40 runs scored on the `dedup` validation list; `clean200unlisted` uses only the 200 images that are in no published list. The checkpoints of `Base+MW'` seed 123 and YOLO11m-seg seed 42 were not available |
 | `analysis_plan.md` | Plan of the 32 runs started on 26 December 2026, written before any of them had finished, and an addendum of 27 December |
 | `other_values.csv` | Numbers quoted in the paper that need detections, images or training logs, with intervals and method; not recomputed by the scripts |
@@ -34,7 +35,7 @@ the codes used during the project; `../README.md` has the full table of names.
 - `xs_ai4_*`: transfer to the AI4MARS test set without training on AI4MARS.
 
 An empty field means that the value does not exist or was not computed; the `note` column names the larger gaps. The 29 runs of the
-overlap experiment have mask AP only. Void-aware AP of YOLO11m-seg has three decimals.
+overlap experiment have mask AP only, except for the file above. Void-aware AP of YOLO11m-seg has three decimals.
 
 **Overlap experiment.** `training_list` is `clean`, `seen1` or `seen2` (`../splits/overlap/`), and YOLO11m-seg uses an input of 512 pixels here, not 576. `../training/score_overlap.py` computes such rows
 from detections. `test_images` is the test half (`h1`,

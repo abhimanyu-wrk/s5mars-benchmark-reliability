@@ -11,7 +11,7 @@ def pairs(a, b, m):
     return pd.DataFrame([dict(seed_a=s, matched=int(s == t), diff=x - y) for s, x in zip(A.seed, A[m]) for t, y in zip(B.seed, B[m])])
 
 
-MET = [("val", "Validation AP"), ("test", "Test AP"), ("nohole", "Test AP\nwithout $\\it{hole}$"), ("iw", "Instance-\nweighted AP")]
+MET = [("val", "Validation AP"), ("test", "Test AP"), ("nohole", "Test AP\nwithout $\\it{hole}$"), ("nat", "Natural-\nclass AP")]
 CON = [(("Base+W", "Base"), "Base+W", "Base+W \u2212 Base"), (("Base+M", "Base"), "Base+M", "Base+M \u2212 Base"), (("Base+MW", "Base+W"), "Base+MW", "Base+MW \u2212 Base+W")]
 fig, axs = plt.subplots(1, 3, figsize=(6.5, 3.2), sharex=True, sharey=True); rng = np.random.default_rng(3)
 fig.subplots_adjust(left=.125, right=.992, top=.915, bottom=.225, wspace=.06)
