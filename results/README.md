@@ -4,7 +4,7 @@
 |---|---|
 | `s5mars_runs.csv` | 53 runs trained with the published S5Mars lists: 23 runs of the five Mask DINO configurations of the first series, 5 of Base-full, 5 of Mask2Former, 5 of YOLO11m-seg (input 576), 15 controls |
 | `s5mars_overlap_runs.csv` | 29 runs of the overlap experiment, one row per run and set of test images (see below) |
-| `s5mars_cleanval_runs.csv` | 27 runs of the first series scored on the `dedup` validation list; `clean200unlisted` uses only the 200 images that are in no published list. The checkpoints of `Base+MW'` seed 123 and YOLO11m-seg seed 42 were not available |
+| `s5mars_cleanval_runs.csv` | 27 of the first 40 runs scored on the `dedup` validation list; `clean200unlisted` uses only the 200 images that are in no published list. The checkpoints of `Base+MW'` seed 123 and YOLO11m-seg seed 42 were not available |
 | `analysis_plan.md` | Plan of the 32 runs started on 26 December 2026, written before any of them had finished, and an addendum of 27 December |
 | `other_values.csv` | Numbers quoted in the paper that need detections, images or training logs, with intervals and method; not recomputed by the scripts |
 | `ai4mars_runs.csv` | 4 runs trained on AI4MARS: two per round of instance labels (section on how instances are defined) |

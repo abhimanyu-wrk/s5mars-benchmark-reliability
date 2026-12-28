@@ -45,7 +45,7 @@ for the switches `USE_PTPE`, `USE_PGCP`, `USE_GGCE`, `USE_AMWS` and `USE_STATIC_
   2026 we cloned this repository (commit `4ea1c70`) on Kaggle and ran `run.sh` from setup to evaluation with three shortened
   configs: `s5_Base+MW_s42` and `s5_Mask2Former_s42` (300 iterations, evaluation on 40 images per split) and `ov_YOLO11m-seg_seen1_s42`
   (one epoch, full evaluation). All three finished without an error. No full-length run was repeated with `run.sh`.
-- **Source commits are inferred.** The runs cloned the main branches of Detectron2, Mask DINO and Mask2Former. The setup
+- **Source commits are inferred.** The first 40 runs cloned the main branches of Detectron2, Mask DINO and Mask2Former (later runs used fixed commits). The setup
   scripts now check out the commits that were the newest at the time; see `VERSIONS.md`. `patch_maskdino.py` stops with an
   error if a target string is missing.
 - **The COCO weights of Mask DINO do not fit completely.** The runs use the upstream config `maskdino_R50_bs16_50ep_3s.yaml`

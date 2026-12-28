@@ -1,4 +1,5 @@
-<!-- Unchanged copy of the plan. The script analysis/overlap_splits.py named in it needs the label maps and project files that
+<!-- Copy of the plan. Parts A to C are unchanged. In the addendum, the first sentence and the title were reworded for this package; the design,
+the questions, and the analysis are unchanged. The script analysis/overlap_splits.py named in it needs the label maps and project files that
 are not part of this package; the lists it produced are in ../splits/overlap/.
 The 89% given in the plan for the published lists should read 88% (706 of 800 test images). The addendum at the end was added on 27 December. -->
 # Analysis plan for the runs started 26 December 2026, 16:30 UTC (written before any result was available)

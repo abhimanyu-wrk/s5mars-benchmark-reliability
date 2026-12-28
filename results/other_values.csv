@@ -70,3 +70,9 @@ seed_share_rover_trace_hole_first_series,90,80,100,%,three rare classes dominate
 seed_share_rover_trace_hole_Base-full,90,66,140,%,three rare classes dominate the noise,Share of the three classes together in the seed variance of class-mean test AP; resampled seeds
 seed_share_rover_trace_hole_Mask2Former,66,49,97,%,three rare classes dominate the noise,Share of the three classes together in the seed variance of class-mean test AP; resampled seeds
 seed_share_rover_trace_hole_YOLO11m-seg,72,31,93,%,three rare classes dominate the noise,Share of the three classes together in the seed variance of class-mean test AP; resampled seeds
+overlap_seen_yolo_class_mean_groups_resampled,4.22,0.55,5.95,pp,effect of training images from the test sols,"seeds and groups of linked sols resampled, 1000 resamples"
+overlap_even_yolo_class_mean_groups_resampled,4.21,0.82,5.85,pp,effect of training images from the test sols,"seeds and groups of linked sols resampled, 1000 resamples"
+overlap_seen_yolo_natural_groups_resampled,1.38,0.35,2.18,pp,effect of training images from the test sols,"seeds and groups of linked sols resampled, 1000 resamples"
+overlap_even_yolo_natural_groups_resampled,1.57,0.91,2.15,pp,effect of training images from the test sols,"seeds and groups of linked sols resampled, 1000 resamples"
+overlap_even_yolo_without_rocknest_class_mean,2.83,1.84,3.81,pp,effect of training images from the test sols,test images outside sols 55 to 100; t interval over five seeds
+overlap_even_yolo_without_rocknest_natural,1.49,1.19,1.80,pp,effect of training images from the test sols,test images outside sols 55 to 100; t interval over five seeds

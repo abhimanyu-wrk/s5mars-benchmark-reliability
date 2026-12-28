@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper below."
 type: software
-title: "Code and data for: Reliability of model comparisons on Curiosity rover images: shared scenes, rare classes, and training variability in the S5Mars benchmark"
+title: "Code and data for: Reliability of instance segmentation comparisons on Curiosity rover images: shared scenes, rare classes, and training variability in the S5Mars benchmark"
 version: 1.0.0
 license: Apache-2.0
 authors:
@@ -16,7 +16,7 @@ authors:
     affiliation: "Department of Computer Science, Dayananda Sagar College of Engineering"
 preferred-citation:
   type: article
-  title: "Reliability of model comparisons on Curiosity rover images: shared scenes, rare classes, and training variability in the S5Mars benchmark"
+  title: "Reliability of instance segmentation comparisons on Curiosity rover images: shared scenes, rare classes, and training variability in the S5Mars benchmark"
   status: in-preparation
   authors:
     - family-names: Dutta

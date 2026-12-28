@@ -1,4 +1,4 @@
-# Code and data for "Reliability of model comparisons on Curiosity rover images: shared scenes, rare classes, and training variability in the S5Mars benchmark"
+# Code and data for "Reliability of instance segmentation comparisons on Curiosity rover images: shared scenes, rare classes, and training variability in the S5Mars benchmark"
 
 The paper uses 82 training runs of Mask DINO, Mask2Former and YOLO11m-seg on S5Mars to ask when a difference in COCO AP can
 be trusted. This package holds the evaluation tools, the results of every reported run, corrected split files, and the
