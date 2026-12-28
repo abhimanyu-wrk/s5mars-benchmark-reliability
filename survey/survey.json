@@ -917,7 +917,8 @@
    "spread_or_test": "SD (class IoUs)",
    "class_shares": null,
    "multi": 1,
-   "s5": 1
+   "s5": 1,
+   "note": "gain in the 5-1 setting; +8.3 in the 3-2 setting"
   },
   {
    "key": "lee2026nnmnet",
@@ -969,7 +970,7 @@
    "gain": 1.19,
    "runs": null,
    "spread_or_test": null,
-   "class_shares": "T",
+   "class_shares": "R, T",
    "multi": 1,
    "note": "three runs with SD for classification only"
   },
@@ -1013,7 +1014,8 @@
    "runs": null,
    "spread_or_test": null,
    "class_shares": "D",
-   "multi": 1
+   "multi": 1,
+   "note": "over Mask2Former (75.84); the text of the study gives +2.41 over another network"
   },
   {
    "key": "lin2025lissemars",

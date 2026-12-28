@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compare the labels of the same ground in two overlapping frames of one sequence.
 
-  python label_agreement.py --data S5Mars_data --work work [--pairs 1500] [--workers 5]
+  python label_agreement.py --data S5Mars_data --work work [--pairs 1500] [--workers 5] [--class-margin 0]
 
 Needs the output folder of match_scenes.py. Prints pixel agreement and the share of instances that are repeated with IoU >= 0.5,
 with 95% intervals from a bootstrap over sequences. Writes work/label_agreement.json.
@@ -19,13 +19,20 @@ import numpy as np
 import match_scenes as M
 from s5mars_io import CLASSES, Data, instances, parse
 
-_D = None
+_D, _K = None, 0
 
 
-def _init(data, folder):
-    global _D
+def _init(data, folder, margin=0):
+    global _D, _K
+    _K = margin
     M._init_features(folder)
     _D = Data(data)
+
+
+def near_boundary(l, k):
+    """Pixels within k pixels of a change of label (unlabeled counts as a label)."""
+    n = np.ones((2 * k + 1, 2 * k + 1), np.uint8)
+    return cv2.dilate(l, n) != cv2.erode(l, n)
 
 
 def compare(t):
@@ -43,7 +50,8 @@ def compare(t):
     wb = cv2.warpPerspective(lb, Hf, size, flags=cv2.INTER_NEAREST)
     seen = cv2.warpPerspective(np.ones_like(lb), Hf, size, flags=cv2.INTER_NEAREST)
     seen = cv2.erode(np.pad(seen, 1), np.ones((17, 17)))[1:-1, 1:-1] > 0  # drop an 8-px border of the shared area
-    C = np.bincount(la[seen].astype(int) * 10 + wb[seen], minlength=100).reshape(10, 10)
+    use = seen & ~near_boundary(la, _K) & ~near_boundary(wb, _K) if _K else seen  # pixel counts only, not instances
+    C = np.bincount(la[use].astype(int) * 10 + wb[use], minlength=100).reshape(10, 10)
     other, rows = instances(wb), []
     iou = lambda m, n: (m & n).sum() / (m | n).sum()
     for c, m in instances(la):
@@ -69,6 +77,7 @@ def main():
     ap.add_argument("--work", required=True)
     ap.add_argument("--pairs", type=int, default=1500)
     ap.add_argument("--workers", type=int, default=5)
+    ap.add_argument("--class-margin", type=int, default=0, help="leave out pixels this close to a class boundary in either label map")
     a = ap.parse_args()
     folder = os.path.join(a.work, "features")
     ix = {str(n): i for i, n in enumerate(np.load(os.path.join(folder, "names.npy")))}
@@ -81,7 +90,7 @@ def main():
                 T.append((ix[x], ix[y], x, y))
     print(f"{len(T)} eligible pairs")
     T = [T[k] for k in np.random.default_rng(3).permutation(len(T))[:a.pairs]]
-    with Pool(a.workers, _init, (a.data, folder)) as p:
+    with Pool(a.workers, _init, (a.data, folder, a.class_margin)) as p:
         out = [r for r in p.imap(compare, T, 10) if r]
     seq = sorted({r[2] for r in out})
     C, R = np.zeros((len(seq), 10, 10)), np.zeros((len(seq), 9, 3))

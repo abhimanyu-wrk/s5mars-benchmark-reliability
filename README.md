@@ -69,7 +69,7 @@ training logs are listed with their intervals in `results/other_values.csv`; the
 | SynMars-TW (only in this package, not in the paper) | `tab_synmars.tex` | `synmars_runs.csv` |
 | Effect of training images from the sols of the test images | `tab_overlap.tex` | `s5mars_overlap_runs.csv`; made and compared by `figures/fig_overlap.py` |
 | Control for the number of sols | `tab_even.tex` | `s5mars_overlap_runs.csv`; made and compared by `tab_even.py` |
-| Overlap experiment, main table | `tab_effect.tex` | the values of `tab_overlap.tex` and `tab_even.tex`, and rows without Rocknest from `other_values.csv`; not part of a check |
+| Overlap experiment, main table | `tab_effect.tex` | the values of `tab_overlap.tex` and `tab_even.tex`, the row for soil, sand, bedrock, and rock from `s5mars_overlap_runs.csv` (mean of the four classes), and rows without Rocknest from `other_values.csv`; not part of a check |
 | Share of each class in the seed variance | `tab_shares.tex` | `other_values.csv` and `figures/data/variance_shares.csv`; not part of a check |
 | Overlap experiment, terrain maps of Mask2Former | `tab_miou.tex` | `s5mars_overlap_iou.csv`; not part of a check |
 | Sensitivity of the contrasts | `tab_sensitivity.tex` | `s5mars_sensitivity_*.csv`; made by `tab_sensitivity.py`, not part of `--check` |

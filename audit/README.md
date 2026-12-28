@@ -46,13 +46,14 @@ account for occlusion.
 test, RANSAC, 2 px, at least 40 inliers) and the label map of the second frame is warped to the first. An 8-px border of the shared area is
 dropped. Pixel agreement uses pixels labeled in both frames. An instance is a connected region of one class of at least 9 px; only
 those completely inside the shared area count, and one is repeated if the other frame has an instance with IoU >= 0.5. Intervals come from
-2,000 bootstrap resamples of the sequences.
+2,000 bootstrap resamples of the sequences. `--class-margin 8` leaves out the pixels within 8 px of a class boundary in either label map (the check in
+the paper that slightly different outlines are not the reason for the disagreement).
 
 ## Checks
 
 - On sols 300-316 this code reproduces all 1,245 links of `../splits/scene_links.csv` with identical inlier counts.
 - In pairs of a left and a right Mastcam image of one sol, the median scale is 2.92; the ratio of the focal lengths is 100/34 = 2.94.
-- 60 random accepted test-training pairs were inspected by an AI model with image input, in two passes, and afterwards by one of the authors, who reached the same result without access to the answers of the AI model but had seen aligned views of accepted pairs before; about half of them were recognized only after registration: all show the same ground. Of 40 random
+- 60 random accepted test-training pairs were inspected by an AI model with image input, in two passes, and afterwards by one of the authors, who judged the same pairs, compared the result with these answers and reported no difference (the author had seen aligned views of accepted pairs before, and the single answers were not saved); about half of them were recognized only after registration: all show the same ground. Of 40 random
   rejected pairs with similar thumbnails, at least 2 do share ground. The counts are therefore more likely too low than too high.
 
 Pairs drawn by `label_agreement.py` depend on the order of the link file, so its results can differ slightly from the published ones.

@@ -81,9 +81,64 @@ overlap_effect_mask2former_without_rocknest_class_mean_s123,3.26,,,pp,effect of 
 overlap_effect_mask2former_without_rocknest_natural_s42,2.49,,,pp,effect of training images from the test sols,"AP(seen1) - AP(clean) on half 2, test images outside sols 55 to 100, one seed"
 overlap_effect_mask2former_without_rocknest_natural_s123,1.66,,,pp,effect of training images from the test sols,"AP(seen1) - AP(clean) on half 2, test images outside sols 55 to 100, one seed"
 overlap_mask2former_threshold_free_miou_change,14.2,9.1,19.5,pp,effect of training images from the test sols,"half 2, from 58.9 (clean) to 73.1 (seen1); seeds and sols resampled"
-overlap_effect_yolo_natural_more_than_5m,1.1,0.3,2.0,pp,effect of training images from the test sols,126 test images surely more than 5 m from any clean training position; t interval over five seeds
 overlap_effect_yolo_natural_other_images,1.5,0.6,2.3,pp,effect of training images from the test sols,the other 673 test images; t interval over five seeds
 seeds_and_sols_interval_Mask2Former-Base+W,1.48,-0.74,3.37,pp,ranking of the model families,"class-mean test AP; seeds and test sols resampled, 2000 resamples"
 seeds_and_sols_interval_Base-full-Mask2Former,1.06,-0.67,2.97,pp,ranking of the model families,"class-mean test AP; seeds and test sols resampled, 2000 resamples"
 seeds_and_sols_interval_Base-full-Base,3.54,1.17,5.80,pp,ranking of the model families,"class-mean test AP; seeds and test sols resampled, 2000 resamples"
 overlap_mask2former_threshold_free_miou_natural_change,2.3,-2.6,6.7,pp,effect of training images from the test sols,"half 2, mean over six natural classes; seeds and sols resampled"
+overlap_yolo_clean_without_rocknest_class_mean,37.6,,,%,effect of training images from the test sols,"YOLO11m-seg, mean of the two halves, five seeds; training on the clean list, test images without Rocknest"
+overlap_yolo_clean_without_rocknest_natural,42.3,,,%,effect of training images from the test sols,"YOLO11m-seg, mean of the two halves, five seeds; training on the clean list, test images without Rocknest"
+overlap_m2f_clean_without_rocknest_class_mean,39.1,,,%,effect of training images from the test sols,"Mask2Former, half 2, two seeds; training on the clean list, test images without Rocknest"
+overlap_m2f_clean_without_rocknest_natural,45.9,,,%,effect of training images from the test sols,"Mask2Former, half 2, two seeds; training on the clean list, test images without Rocknest"
+overlap_yolo_seen_minus_clean_soil_sand_bedrock_rock_groups,1.2,0.44,1.86,pp,effect of training images from the test sols,"groups of linked sols resampled, 2000 resamples"
+hole_instances_row_of_laser_pits,8,,,instances,effect of training images from the test sols,"all 66 instances of the dataset, sorted by an AI model from the images and their sols; in the clean list 3, in the sol-disjoint test list 4"
+hole_instances_drill_hole,26,,,instances,effect of training images from the test sols,"all 66 instances of the dataset, sorted by an AI model from the images and their sols; in the clean list 25, in the sol-disjoint test list 0"
+hole_instances_scoop_trench_or_disturbed_sand,19,,,instances,effect of training images from the test sols,"all 66 instances of the dataset, sorted by an AI model from the images and their sols; in the clean list 0, in the sol-disjoint test list 19"
+hole_instances_broken_rock,5,,,instances,effect of training images from the test sols,"all 66 instances of the dataset, sorted by an AI model from the images and their sols; in the clean list 0, in the sol-disjoint test list 0"
+hole_instances_brushed_or_scraped_rock,7,,,instances,effect of training images from the test sols,"all 66 instances of the dataset, sorted by an AI model from the images and their sols; in the clean list 1, in the sol-disjoint test list 6"
+hole_instances_gap_beside_a_rock,1,,,instances,effect of training images from the test sols,"all 66 instances of the dataset, sorted by an AI model from the images and their sols; in the clean list 0, in the sol-disjoint test list 1"
+scoop_marks_found_yolo_h1_clean,0,,,%,effect of training images from the test sols,"share of the 6 instances found at IoU 0.5, mean over seeds"
+scoop_marks_found_yolo_h1_seen,97,,,%,effect of training images from the test sols,"share of the 6 instances found at IoU 0.5, mean over seeds"
+scoop_marks_found_yolo_h2_clean,0,,,%,effect of training images from the test sols,"share of the 13 instances found at IoU 0.5, mean over seeds"
+scoop_marks_found_yolo_h2_seen,54,,,%,effect of training images from the test sols,"share of the 13 instances found at IoU 0.5, mean over seeds"
+scoop_marks_found_m2f_h2_clean,4,,,%,effect of training images from the test sols,"share of the 13 instances found at IoU 0.5, mean over seeds"
+scoop_marks_found_m2f_h2_seen,92,,,%,effect of training images from the test sols,"share of the 13 instances found at IoU 0.5, mean over seeds"
+tracks_found_on_pebbly_soil_yolo_clean,46,,,%,effect of training images from the test sols,share of the 48 test instances of trace on pebbly or rocky soil found at IoU 0.5; ground read by an AI model
+tracks_found_on_pebbly_soil_yolo_seen,59,,,%,effect of training images from the test sols,share of the 48 test instances of trace on pebbly or rocky soil found at IoU 0.5; ground read by an AI model
+tracks_found_on_pebbly_soil_yolo_even,63,,,%,effect of training images from the test sols,share of the 48 test instances of trace on pebbly or rocky soil found at IoU 0.5; ground read by an AI model
+tracks_on_pebbly_soil_clean_list,70,,,%,effect of training images from the test sols,share of 124 regions; ground read by an AI model
+tracks_over_quarter_frame_clean_list,7,,,%,effect of training images from the test sols,share of 124 regions
+tracks_on_pebbly_soil_test_list,94,,,%,effect of training images from the test sols,share of 52 regions; ground read by an AI model
+tracks_over_quarter_frame_test_list,35,,,%,effect of training images from the test sols,share of 52 regions
+soldisjoint_test_within_5m_of_training_position,67.7,,,%,corrected lists,541 of 799 images; PDS index and NASA waypoints
+soldisjoint_test_within_5m_without_rocknest,54.7,,,%,corrected lists,310 of 567 images
+published_test_within_5m_of_training_position,85.5,,,%,corrected lists,684 of 800 images; training images of other sols
+overlap_effect_yolo_natural_far_5m_exact,0.8,-0.7,2.4,pp,effect of training images from the test sols,258 test images more than 5 m from any clean training position; t interval over five seeds
+overlap_effect_mask2former_natural_far_5m_exact_seed42,1.8,,,pp,effect of training images from the test sols,258 test images more than 5 m from any clean training position; half 2
+overlap_effect_mask2former_natural_far_5m_exact_seed123,1.9,,,pp,effect of training images from the test sols,258 test images more than 5 m from any clean training position; half 2
+overlap_effect_yolo_class_mean_far_5m_exact,4.3,3.3,5.4,pp,effect of training images from the test sols,258 test images more than 5 m from any clean training position; t interval over five seeds
+overlap_effect_mask2former_class_mean_far_5m_exact_seed42,7.5,,,pp,effect of training images from the test sols,258 test images more than 5 m from any clean training position; half 2
+overlap_effect_mask2former_class_mean_far_5m_exact_seed123,3.7,,,pp,effect of training images from the test sols,258 test images more than 5 m from any clean training position; half 2
+overlap_effect_yolo_natural_near_5m_exact,1.8,1.3,2.3,pp,effect of training images from the test sols,the other 541 test images; t interval over five seeds
+overlap_effect_mask2former_natural_near_5m_exact_seed42,2.4,,,pp,effect of training images from the test sols,the other 541 test images; half 2
+overlap_effect_mask2former_natural_near_5m_exact_seed123,2.7,,,pp,effect of training images from the test sols,the other 541 test images; half 2
+overlap_effect_yolo_class_mean_near_5m_exact,3.5,2.3,4.8,pp,effect of training images from the test sols,the other 541 test images; t interval over five seeds
+overlap_effect_mask2former_class_mean_near_5m_exact_seed42,8.3,,,pp,effect of training images from the test sols,the other 541 test images; half 2
+overlap_effect_mask2former_class_mean_near_5m_exact_seed123,8.9,,,pp,effect of training images from the test sols,the other 541 test images; half 2
+rock_labeled_bedrock_without_4px_at_class_boundaries,35.3,25.0,47.9,%,label consistency,1500 frame pairs; pixels within this distance of a class boundary in either map left out; 2000 resamples of sequences
+rock_labeled_bedrock_without_8px_at_class_boundaries,35.8,24.4,50.0,%,label consistency,1500 frame pairs; pixels within this distance of a class boundary in either map left out; 2000 resamples of sequences
+rock_labeled_bedrock,35.0,25.8,46.1,%,label consistency,1500 frame pairs; 2000 resamples of sequences
+overlap_effect_yolo_natural_far_minus_near_5m_exact,-1.0,-2.1,0.2,pp,effect of training images from the test sols,258 against 541 test images; t interval over five seeds
+label_agreement_without_8px_at_class_boundaries,97.0,96.0,97.9,%,label consistency,1500 frame pairs; pixels within this distance of a class boundary in either map left out; 2000 resamples of sequences
+overlap_control_yolo_seen_minus_clean_class_mean_validation,0.44,-0.80,1.67,pp,effect of training images from the test sols,300 validation images that share no sol with any list; mean of the two lists; t interval over five seeds
+overlap_control_yolo_seen_minus_clean_class_mean_test_minus_validation,3.78,2.36,5.21,pp,effect of training images from the test sols,300 validation images that share no sol with any list; mean of the two lists; t interval over five seeds
+overlap_control_yolo_seen_minus_clean_natural_validation,0.06,-0.63,0.75,pp,effect of training images from the test sols,300 validation images that share no sol with any list; mean of the two lists; t interval over five seeds
+overlap_control_yolo_seen_minus_clean_natural_test_minus_validation,1.32,0.88,1.76,pp,effect of training images from the test sols,300 validation images that share no sol with any list; mean of the two lists; t interval over five seeds
+overlap_control_yolo_even_minus_clean_class_mean_validation,1.06,0.27,1.85,pp,effect of training images from the test sols,300 validation images that share no sol with any list; mean of the two lists; t interval over five seeds
+overlap_control_yolo_even_minus_clean_class_mean_test_minus_validation,3.16,1.93,4.38,pp,effect of training images from the test sols,300 validation images that share no sol with any list; mean of the two lists; t interval over five seeds
+overlap_control_yolo_even_minus_clean_natural_validation,0.40,-0.69,1.49,pp,effect of training images from the test sols,300 validation images that share no sol with any list; mean of the two lists; t interval over five seeds
+overlap_control_yolo_even_minus_clean_natural_test_minus_validation,1.17,0.18,2.16,pp,effect of training images from the test sols,300 validation images that share no sol with any list; mean of the two lists; t interval over five seeds
+overlap_control_mask2former_seen_minus_clean_class_mean_validation_seed42,0.56,,,pp,effect of training images from the test sols,300 validation images that share no sol with any list
+overlap_control_mask2former_seen_minus_clean_class_mean_validation_seed123,0.71,,,pp,effect of training images from the test sols,300 validation images that share no sol with any list
+overlap_control_mask2former_seen_minus_clean_natural_validation_seed42,0.15,,,pp,effect of training images from the test sols,300 validation images that share no sol with any list
+overlap_control_mask2former_seen_minus_clean_natural_validation_seed123,0.35,,,pp,effect of training images from the test sols,300 validation images that share no sol with any list

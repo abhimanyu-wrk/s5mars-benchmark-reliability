@@ -4,6 +4,7 @@
 |---|---|
 | `s5mars_runs.csv` | 53 runs trained with the published S5Mars lists: 23 runs of the five Mask DINO configurations of the first series, 5 of Base-full, 5 of Mask2Former, 5 of YOLO11m-seg (input 576), 15 controls |
 | `s5mars_overlap_runs.csv` | 29 runs of the overlap experiment, one row per run and set of test images (see below) |
+| `s5mars_overlap_val.csv` | Mask AP per class of the 29 runs of the overlap experiment on the 300 validation images, which share no sol with any list (control with unrelated sols) |
 | `s5mars_overlap_iou.csv` | IoU per class of the threshold-free terrain maps of the four Mask2Former runs of the overlap experiment, second test half (`h2`), with and without the images from Rocknest (sols 55 to 100) |
 | `s5mars_cleanval_runs.csv` | 27 of the first 40 runs scored on the `dedup` validation list; `clean200unlisted` uses only the 200 images that are in no published list. The checkpoints of `Base+MW'` seed 123 and YOLO11m-seg seed 42 were not available |
 | `analysis_plan.md` | Plan of the 32 runs started on 26 December 2026, written before any of them had finished, and an addendum of 27 December |

@@ -19,9 +19,12 @@ Each split uses all 6,000 images once.
 ground that is also visible in a training frame. The 200 unlisted images are simpler than the rest (11.6 against 16.6 labeled
 instances per image, one quarter to one third of the usual `rock` count), so the `dedup` validation set is not a miniature of
 the test set: scores on the two are not interchangeable. Use `soldisjoint` when that matters. It separates days, **not sites**: the rover often stays at one place for many sols. According to
-published rover positions (NASA waypoints of the traverse), between 57% and 84% of its test images were taken within 5 m of a position
-from which the training list also has images, taken on other sols. The range is wide because the file names do not tell whether an image
-from a sol with a drive was taken before or after the drive. Scores at places the rover has never visited may be lower. Its test set is new, so its scores are
+the index tables of the NASA Planetary Data System (site and drive number per image, `rover_positions.csv`) and the published rover
+positions (NASA waypoints of the traverse), 541 of its 799 test images (68%) were taken within 5 m of a position from which the training
+list also has images, taken on other sols (55% without Rocknest).
+`rover_positions.csv`: first 22 characters of the image name, `ROVER_MOTION_COUNTER` site and drive, and whether the position is a
+published waypoint (`exact`), lies between two waypoints of the site (`interpolated`), or is unknown (`none`). Easting and northing
+are in meters. `python position_shares.py` prints the shares within 1 to 50 m. Scores at places the rover has never visited may be lower. Its test set is new, so its scores are
 not comparable with published S5Mars results, and models trained on the official list must be retrained for it.
 
 ## Lists of the overlap experiment (`overlap/`)

@@ -5,3 +5,6 @@
 
 The records were screened once, by an AI model, without a second screener. 41 records without an abstract were excluded by title alone.
 Papers that speak only of "terrain classification" are found only if they cite S5Mars or AI4MARS.
+
+Addendum, 28 December 2026: one of the 51 records without accessible full text was opened later (RSU-Net, doi:10.1088/1742-6596/2762/1/012001;
+rock segmentation, F1 67.71 against 66.90 for the best competitor, number of runs not stated). It is not included in `survey.json` or in the table of the paper.
