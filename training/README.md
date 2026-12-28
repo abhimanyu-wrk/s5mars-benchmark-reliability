@@ -41,8 +41,10 @@ for the switches `USE_PTPE`, `USE_PGCP`, `USE_GGCE`, `USE_AMWS` and `USE_STATIC_
 - **`ai4_*_testsel` cannot be repeated with these scripts.** In this first round all regions of a class in an image formed one instance, no
   validation images were held out, and the checkpoint was selected on the test images. `prep_ai4mars.py` makes the labels of the
   second round, so `run.sh` stops for these two configs.
-- **`run.sh` has not been run end to end.** It was checked for syntax only. The runs in the paper used the same commands as
-  notebook cells on Kaggle (two Tesla T4 GPUs). `run.sh` puts these commands in one file.
+- **What was tested.** The runs in the paper used the commands of `run.sh` as notebook cells on Kaggle (two Tesla T4 GPUs). On 28 December
+  2026 we cloned this repository (commit `4ea1c70`) on Kaggle and ran `run.sh` from setup to evaluation with three shortened
+  configs: `s5_Base+MW_s42` and `s5_Mask2Former_s42` (300 iterations, evaluation on 40 images per split) and `ov_YOLO11m-seg_seen1_s42`
+  (one epoch, full evaluation). All three finished without an error. No full-length run was repeated with `run.sh`.
 - **Source commits are inferred.** The runs cloned the main branches of Detectron2, Mask DINO and Mask2Former. The setup
   scripts now check out the commits that were the newest at the time; see `VERSIONS.md`. `patch_maskdino.py` stops with an
   error if a target string is missing.
@@ -54,7 +56,7 @@ for the switches `USE_PTPE`, `USE_PGCP`, `USE_GGCE`, `USE_AMWS` and `USE_STATIC_
   layers. They start from random values in all Mask DINO runs of the first series, so its configurations are treated alike. Mask2Former loses
   only its class layer. The checkpoint for the config used is `maskdino_r50_50ep_300q_hid1024_3sd1_...`. The five Base-full runs use it
   (`init_hid: 1024`); only the class layers (4,627 parameters) do not fit. `check_init.py` finds such errors before training.
-- **Last 32 runs.** The YOLO11m-seg runs with input 576 and those of the overlap experiment were trained several per session by a
+- **Later runs.** The YOLO11m-seg runs with input 576 and those of the overlap experiment were trained several per session by a
   notebook with the same training command, prediction and scoring functions as `yolo_s5mars.py`, but without its speed test and AP of thing and stuff
   classes. That notebook is not included. It kept a separate image folder per training list and a separate output folder per run, and
   its logs show 4,997 training images for the published and 4,901 for the other lists. These YOLO11m-seg runs have no entry in

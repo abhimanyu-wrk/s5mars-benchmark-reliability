@@ -1,0 +1,38 @@
+{
+ "even-clean|class mean": [
+  1.3388221494319752,
+  7.483741277225952
+ ],
+ "even-clean|without hole": [
+  1.017552903312745,
+  5.485916655130745
+ ],
+ "even-clean|natural terrain (six frequent)": [
+  0.7594059627124286,
+  2.2984289503352335
+ ],
+ "seen-even|class mean": [
+  -1.4735488254338078,
+  1.6798432819239508
+ ],
+ "seen-even|without hole": [
+  -1.3994289841815917,
+  0.7905983910930617
+ ],
+ "seen-even|natural terrain (six frequent)": [
+  -0.9677285228540325,
+  0.4608172357198023
+ ],
+ "seen-clean|class mean": [
+  1.6629450285381104,
+  7.180543331076494
+ ],
+ "seen-clean|without hole": [
+  0.8831466071507038,
+  5.103547238929036
+ ],
+ "seen-clean|natural terrain (six frequent)": [
+  0.360929338328036,
+  2.2251395376800955
+ ]
+}

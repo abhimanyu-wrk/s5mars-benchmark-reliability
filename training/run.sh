@@ -6,7 +6,7 @@
 # For the lists of the overlap experiment (train_list in the config) use the scores in overlap_scores.csv, not those in
 # eval_summary.json: the test file holds both halves, and in all lists but "clean" one of them is in the training list.
 #
-# These are the commands of the original notebooks in one file, which was checked for syntax only.
+# These are the commands of the original notebooks in one file, tested with shortened runs (see README.md).
 # The scripts expect the Kaggle layout: datasets under
 # /kaggle/input and a writable /kaggle/working (create both, e.g. as links, on another machine).
 set -euo pipefail

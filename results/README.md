@@ -3,7 +3,7 @@
 | File | Content |
 |---|---|
 | `s5mars_runs.csv` | 53 runs trained with the published S5Mars lists: 23 runs of the five Mask DINO configurations of the first series, 5 of Base-full, 5 of Mask2Former, 5 of YOLO11m-seg (input 576), 15 controls |
-| `s5mars_overlap_runs.csv` | 19 runs of the overlap experiment, one row per run and set of test images (see below) |
+| `s5mars_overlap_runs.csv` | 29 runs of the overlap experiment, one row per run and set of test images (see below) |
 | `s5mars_cleanval_runs.csv` | 27 runs of the first series scored on the `dedup` validation list; `clean200unlisted` uses only the 200 images that are in no published list. The checkpoints of `Base+MW'` seed 123 and YOLO11m-seg seed 42 were not available |
 | `analysis_plan.md` | Plan of the 32 runs started on 26 December 2026, written before any of them had finished, and an addendum of 27 December |
 | `other_values.csv` | Numbers quoted in the paper that need detections, images or training logs, with intervals and method; not recomputed by the scripts |
@@ -33,7 +33,7 @@ the codes used during the project; `../README.md` has the full table of names.
 - `rock_AR_*`: average recall of *rock* by COCO size range.
 - `xs_ai4_*`: transfer to the AI4MARS test set without training on AI4MARS.
 
-An empty field means that the value does not exist or was not computed; the `note` column names the larger gaps. The 19 runs of the
+An empty field means that the value does not exist or was not computed; the `note` column names the larger gaps. The 29 runs of the
 overlap experiment have mask AP only. Void-aware AP of YOLO11m-seg has three decimals.
 
 **Overlap experiment.** `training_list` is `clean`, `seen1` or `seen2` (`../splits/overlap/`), and YOLO11m-seg uses an input of 512 pixels here, not 576. `../training/score_overlap.py` computes such rows
@@ -41,8 +41,8 @@ from detections. `test_images` is the test half (`h1`,
 `h2`), or its part with at least 10% of the frame visible in an image of the other half (`_vis`) or less (`_novis`). Halves that are in
 the training list of a run are left out. Compare `seen1` with `clean` on `h2`, and `seen2` with `clean` on `h1`.
 
-**Pending.** The configs `ov_YOLO11m-seg_even1_*` and `ov_YOLO11m-seg_even2_*` belong to ten control runs described in the addendum of `analysis_plan.md`.
-Their results will be added when the runs have finished.
+`even1` and `even2` are control lists with about as many sols as `clean` (addendum of `analysis_plan.md`). Compare `even1` with `clean` and
+`seen1` on `h2`, and `even2` with `clean` and `seen2` on `h1`.
 
 **Notes**
 

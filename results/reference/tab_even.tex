@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\centering
+\caption{Control for the number of sols, YOLO11m-seg, five seeds, mean of the two test halves. The \emph{even} lists contain the same images from the test sols as the \emph{seen} lists, but nearly the same number of sols as the \emph{clean} list. Differences in mask AP in percentage points with 95\% $t$ intervals over seeds, followed by 95\% bootstrap intervals over seeds and test sols together.}
+\label{tab:even}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\hline\hline
+ & \multicolumn{2}{c}{Even $-$ clean} & \multicolumn{2}{c}{Seen $-$ even} \\
+Measure & Difference & Seeds and sols & Difference & Seeds and sols \\
+\hline
+Class-mean AP & $+4.2$ ($+3.5$, $+5.0$) & ($+1.3$, $+7.5$) & $+0.0$ ($-1.5$, $+1.5$) & ($-1.5$, $+1.7$) \\
+\quad without \emph{hole} & $+3.2$ ($+2.5$, $+4.0$) & ($+1.0$, $+5.5$) & $-0.3$ ($-1.5$, $+0.9$) & ($-1.4$, $+0.8$) \\
+\quad natural classes (six) & $+1.6$ ($+1.2$, $+1.9$) & ($+0.8$, $+2.3$) & $-0.2$ ($-0.9$, $+0.5$) & ($-1.0$, $+0.5$) \\
+\quad \emph{Trace} & $+16.8$ ($+13.3$, $+20.4$) & -- & $-0.5$ ($-6.9$, $+6.0$) & -- \\
+\quad \emph{Hole} & $+12.0$ ($+5.5$, $+18.5$) & -- & $+2.1$ ($-5.0$, $+9.3$) & -- \\
+\hline\hline
+\end{tabular}}
+\end{table}

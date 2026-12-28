@@ -43,4 +43,3 @@ The three Detectron2 commits differ only in comments for a type checker in `proj
 - The commits of the first series were not recorded at run time, as explained.
 - Checksums of the downloaded COCO weights were not recorded. The file names are in the configs.
 - The start times of the YOLO11m-seg runs are not in `sessions.csv`, because their logs have no Detectron2 report.
-- The setup scripts with fixed commits, and `run.sh` as a whole, were checked for syntax only.

@@ -1,6 +1,6 @@
 # Code and data for "Reliability of model comparisons on Curiosity rover images: shared scenes, rare classes, and training variability in the S5Mars benchmark"
 
-The paper uses 72 training runs of Mask DINO, Mask2Former and YOLO11m-seg on S5Mars to ask when a difference in COCO AP can
+The paper uses 82 training runs of Mask DINO, Mask2Former and YOLO11m-seg on S5Mars to ask when a difference in COCO AP can
 be trusted. This package holds the evaluation tools, the results of every reported run, corrected split files, and the
 training code.
 
@@ -67,6 +67,7 @@ training logs are listed with their intervals in `results/other_values.csv`; the
 | Transfer to AI4MARS | `tab_transfer.tex` | `s5mars_runs.csv`, columns `xs_ai4_*` |
 | SynMars-TW (only in this package, not in the paper) | `tab_synmars.tex` | `synmars_runs.csv` |
 | Effect of training images from the sols of the test images | `tab_overlap.tex` | `s5mars_overlap_runs.csv`; made and compared by `figures/fig_overlap.py` |
+| Control for the number of sols | `tab_even.tex` | `s5mars_overlap_runs.csv`; made and compared by `tab_even.py` |
 | Sensitivity of the contrasts | `tab_sensitivity.tex` | `s5mars_sensitivity_*.csv`; made by `tab_sensitivity.py`, not part of `--check` |
 | Published and corrected S5Mars lists | none | `splits/`; not part of this check |
 | Agreement of two labels of the same ground | none | needs the images: `audit/label_agreement.py`; values in `other_values.csv` |
@@ -95,7 +96,8 @@ This needs the dataset and a trained model. `training/prep_s5mars.py` writes the
 ## Retrain
 
 `training/README.md` describes the configs, the steps and the known limits. One Mask DINO run on S5Mars takes about 10 to 13
-hours on two Tesla T4 GPUs. `training/run.sh` was checked for syntax only, not run from start to end.
+hours on two Tesla T4 GPUs. `training/run.sh` was tested from start to end with
+shortened runs, one per model family; see `training/README.md`.
 
 ## Versions
 
