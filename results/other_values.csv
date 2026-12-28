@@ -76,3 +76,10 @@ overlap_seen_yolo_natural_groups_resampled,1.38,0.35,2.18,pp,effect of training 
 overlap_even_yolo_natural_groups_resampled,1.57,0.91,2.15,pp,effect of training images from the test sols,"seeds and groups of linked sols resampled, 1000 resamples"
 overlap_even_yolo_without_rocknest_class_mean,2.83,1.84,3.81,pp,effect of training images from the test sols,test images outside sols 55 to 100; t interval over five seeds
 overlap_even_yolo_without_rocknest_natural,1.49,1.19,1.80,pp,effect of training images from the test sols,test images outside sols 55 to 100; t interval over five seeds
+overlap_effect_mask2former_without_rocknest_class_mean_s42,3.64,,,pp,effect of training images from the test sols,"AP(seen1) - AP(clean) on half 2, test images outside sols 55 to 100, one seed"
+overlap_effect_mask2former_without_rocknest_class_mean_s123,3.26,,,pp,effect of training images from the test sols,"AP(seen1) - AP(clean) on half 2, test images outside sols 55 to 100, one seed"
+overlap_effect_mask2former_without_rocknest_natural_s42,2.49,,,pp,effect of training images from the test sols,"AP(seen1) - AP(clean) on half 2, test images outside sols 55 to 100, one seed"
+overlap_effect_mask2former_without_rocknest_natural_s123,1.66,,,pp,effect of training images from the test sols,"AP(seen1) - AP(clean) on half 2, test images outside sols 55 to 100, one seed"
+overlap_mask2former_threshold_free_miou_change,14.2,9.1,19.5,pp,effect of training images from the test sols,"half 2, from 58.9 (clean) to 73.1 (seen1); seeds and sols resampled"
+overlap_effect_yolo_natural_more_than_5m,1.1,0.3,2.0,pp,effect of training images from the test sols,126 test images surely more than 5 m from any clean training position; t interval over five seeds
+overlap_effect_yolo_natural_other_images,1.5,0.6,2.3,pp,effect of training images from the test sols,the other 673 test images; t interval over five seeds
